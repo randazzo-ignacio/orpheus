@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://uooh6q48m2ft"]
+
+[ext_resource type="Texture2D" uid="uid://d13y0ok56oq6d" path="res://art/placeholder/player/playerGrey_walk1.png" id="1_5pfu3"]
+[ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
+[ext_resource type="Texture2D" uid="uid://dl7e1ur3dc72t" path="res://art/placeholder/player/playerGrey_walk2.png" id="2_o72ir"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5pfu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_o72ir")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b8nog"]
+radius = 55.0
+height = 140.0
+
+[node name="Player" type="Area2D"]
+script = ExtResource("1_rl372")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ruxcw")
+animation = &"walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_b8nog")
+
+[node name="DEBUG" type="RichTextLabel" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
