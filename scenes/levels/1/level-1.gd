@@ -38,7 +38,9 @@ func update_raycast():
 	aim_line.add_point(aim_raycast.get_collision_point())
 
 func shoot_projectile():
-	if Input.is_action_just_pressed("fire"):
+	if player.shot_ready and Input.is_action_just_pressed("fire"):
+		player.shot_ready = false
+		player.current_scale = ""
 		var proj = orpheus_projectile.instantiate()
 		proj.destination = get_screen_edge(get_viewport().get_mouse_position(), player_spawn.position)
 		add_child(proj)

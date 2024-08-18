@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://uooh6q48m2ft"]
+[gd_scene load_steps=7 format=3 uid="uid://uooh6q48m2ft"]
 
 [ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
 [ext_resource type="Texture2D" uid="uid://b74gij3428yvo" path="res://art/2d/characters/orpheus/orpheus-1.svg" id="2_p732i"]
 [ext_resource type="Texture2D" uid="uid://byhqfg4swpgjt" path="res://art/2d/characters/orpheus/orpheus-2.svg" id="3_j41jf"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/projectiles/scales/scales.tscn" id="4_modn4"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
 animations = [{
@@ -41,5 +42,7 @@ offset_left = -159.0
 offset_top = -158.0
 offset_right = 160.0
 offset_bottom = -92.0
+
+[node name="Scales" parent="." instance=ExtResource("4_modn4")]
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
