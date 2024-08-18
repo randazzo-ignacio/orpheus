@@ -48,7 +48,7 @@ shape = SubResource("RectangleShape2D_78j5f")
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
 
 [node name="DEBUG" type="RichTextLabel" parent="."]
-offset_left = -64.0
-offset_top = -40.0
-offset_right = 65.0
-offset_bottom = 40.0
+offset_left = -115.0
+offset_top = -87.0
+offset_right = 116.0
+offset_bottom = -41.0

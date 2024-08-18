@@ -42,9 +42,9 @@ position = Vector2(2.5, 2.5)
 shape = SubResource("CapsuleShape2D_mv202")
 
 [node name="DEBUG" type="RichTextLabel" parent="."]
-offset_left = 39.0
-offset_top = -83.0
-offset_right = 234.0
-offset_bottom = 2.0
+offset_left = -159.0
+offset_top = -158.0
+offset_right = 160.0
+offset_bottom = -92.0
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
