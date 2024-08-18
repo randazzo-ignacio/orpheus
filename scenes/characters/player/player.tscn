@@ -1,40 +1,50 @@
 [gd_scene load_steps=6 format=3 uid="uid://uooh6q48m2ft"]
 
-[ext_resource type="Texture2D" uid="uid://d13y0ok56oq6d" path="res://art/placeholder/player/playerGrey_walk1.png" id="1_5pfu3"]
 [ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
-[ext_resource type="Texture2D" uid="uid://dl7e1ur3dc72t" path="res://art/placeholder/player/playerGrey_walk2.png" id="2_o72ir"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s0i5r"]
+load_path = "res://.godot/imported/orfeo pose 1-02.svg-309e6848b3e9376e15069460a073f6d6.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ohsqq"]
+load_path = "res://.godot/imported/orfeo pose 2-03.svg-e66a47202f0336d5eb4cedb502377aac.ctex"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_5pfu3")
+"texture": SubResource("CompressedTexture2D_s0i5r")
 }, {
 "duration": 1.0,
-"texture": ExtResource("2_o72ir")
+"texture": SubResource("CompressedTexture2D_ohsqq")
 }],
 "loop": true,
 "name": &"walk",
 "speed": 5.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b8nog"]
-radius = 55.0
-height = 140.0
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mv202"]
+radius = 36.5
+height = 177.0
 
 [node name="Player" type="Area2D"]
 script = ExtResource("1_rl372")
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.22, 0.22)
 sprite_frames = SubResource("SpriteFrames_ruxcw")
 animation = &"walk"
+frame = 1
+frame_progress = 0.632622
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-shape = SubResource("CapsuleShape2D_b8nog")
+position = Vector2(2.5, 2.5)
+shape = SubResource("CapsuleShape2D_mv202")
 
 [node name="DEBUG" type="RichTextLabel" parent="."]
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 39.0
+offset_top = -83.0
+offset_right = 234.0
+offset_bottom = 2.0
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

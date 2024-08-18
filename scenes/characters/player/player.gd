@@ -16,7 +16,7 @@ func start(pos):
 	collision.disabled = false
 
 func start_moving():
-	animation.play()
+	animation.play("walk")
 
 func _ready():
 	screen_size = get_viewport_rect().size
@@ -24,6 +24,12 @@ func _ready():
 func _process(_delta):
 	if Input.is_action_pressed("easy_note1"):
 		debug.text = "Note 1"
+	elif Input.is_action_pressed("easy_note2"):
+		debug.text = "Note 2"
+	elif Input.is_action_pressed("easy_note3"):
+		debug.text = "Note 3"
+	elif Input.is_action_pressed("easy_note4"):
+		debug.text = "Note 4"
 
 func _on_body_entered(body):
 	hide()
