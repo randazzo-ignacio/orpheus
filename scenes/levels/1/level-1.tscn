@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://didbf7ik11kx0"]
+[gd_scene load_steps=7 format=3 uid="uid://didbf7ik11kx0"]
 
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="1_l2o0w"]
 [ext_resource type="Script" path="res://scenes/levels/1/level-1.gd" id="1_ligi3"]
 [ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="2_upuh7"]
+[ext_resource type="PackedScene" uid="uid://c0p3isg4x71cp" path="res://scenes/projectiles/orpheus/orpheus-projectile.tscn" id="3_qd2rf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qimnj"]
 size = Vector2(10, 1100)
@@ -13,6 +14,7 @@ size = Vector2(2000, 10)
 [node name="Level-1" type="Node"]
 script = ExtResource("1_ligi3")
 enemy_scene = ExtResource("2_upuh7")
+orpheus_projectile = ExtResource("3_qd2rf")
 
 [node name="Player" parent="." instance=ExtResource("1_l2o0w")]
 position = Vector2(-112, 968)
@@ -29,8 +31,6 @@ position = Vector2(200, 950)
 position = Vector2(128, 112)
 
 [node name="aim_line" type="Line2D" parent="."]
-
-[node name="debug_line" type="Line2D" parent="."]
 
 [node name="walls" type="Node" parent="."]
 

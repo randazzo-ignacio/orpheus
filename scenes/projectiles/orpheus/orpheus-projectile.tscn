@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://c0p3isg4x71cp"]
+
+[ext_resource type="Script" path="res://scenes/projectiles/orpheus/orpheus-projectile.gd" id="1_3pq11"]
+[ext_resource type="Texture2D" uid="uid://dq0cmubpxnv8j" path="res://art/2d/projectiles/projectile-orpheus.svg" id="1_6jja7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h85hp"]
+radius = 24.0
+
+[node name="Orpheus-projectile" type="Area2D"]
+script = ExtResource("1_3pq11")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_6jja7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_h85hp")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

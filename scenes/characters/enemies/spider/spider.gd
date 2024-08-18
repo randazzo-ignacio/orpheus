@@ -7,3 +7,7 @@ func _ready():
 
 func _process(_delta):
 	debug.text = str(self.linear_velocity)
+
+
+#func _on_body_entered(body):
+#	queue_free()
