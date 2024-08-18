@@ -1,21 +1,17 @@
 [gd_scene load_steps=6 format=3 uid="uid://uooh6q48m2ft"]
 
 [ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s0i5r"]
-load_path = "res://.godot/imported/orfeo pose 1-02.svg-309e6848b3e9376e15069460a073f6d6.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ohsqq"]
-load_path = "res://.godot/imported/orfeo pose 2-03.svg-e66a47202f0336d5eb4cedb502377aac.ctex"
+[ext_resource type="Texture2D" uid="uid://b74gij3428yvo" path="res://art/2d/characters/orpheus/orpheus-1.svg" id="2_p732i"]
+[ext_resource type="Texture2D" uid="uid://byhqfg4swpgjt" path="res://art/2d/characters/orpheus/orpheus-2.svg" id="3_j41jf"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("CompressedTexture2D_s0i5r")
+"texture": ExtResource("2_p732i")
 }, {
 "duration": 1.0,
-"texture": SubResource("CompressedTexture2D_ohsqq")
+"texture": ExtResource("3_j41jf")
 }],
 "loop": true,
 "name": &"walk",
@@ -34,7 +30,6 @@ metadata/_edit_group_ = true
 scale = Vector2(0.22, 0.22)
 sprite_frames = SubResource("SpriteFrames_ruxcw")
 animation = &"walk"
-frame = 1
 frame_progress = 0.632622
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
