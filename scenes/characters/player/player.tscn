@@ -1,6 +1,7 @@
-[gd_scene load_steps=7 format=3 uid="uid://uooh6q48m2ft"]
+[gd_scene load_steps=8 format=3 uid="uid://uooh6q48m2ft"]
 
 [ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
+[ext_resource type="PackedScene" uid="uid://c0p3isg4x71cp" path="res://scenes/projectiles/orpheus/orpheus-projectile.tscn" id="2_e6my6"]
 [ext_resource type="Texture2D" uid="uid://b74gij3428yvo" path="res://art/2d/characters/orpheus/orpheus-1.svg" id="2_p732i"]
 [ext_resource type="Texture2D" uid="uid://byhqfg4swpgjt" path="res://art/2d/characters/orpheus/orpheus-2.svg" id="3_j41jf"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/projectiles/scales/scales.tscn" id="4_modn4"]
@@ -25,6 +26,7 @@ height = 177.0
 
 [node name="Player" type="Area2D"]
 script = ExtResource("1_rl372")
+orpheus_projectile = ExtResource("2_e6my6")
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]

@@ -1,6 +1,8 @@
 extends Area2D
 
 @export var easy_mode = true
+@export var spawn_location = Vector2.ZERO
+@export var orpheus_projectile :PackedScene
 @onready var debug = $DEBUG
 @onready var animation = $AnimatedSprite2D
 @onready var collision = $CollisionShape2D
@@ -11,7 +13,6 @@ signal hit
 @onready var screen_size = get_viewport_rect().size
 var current_scale = String("")
 var shot_ready = false
-@export var combo_size = 3 
 
 func start(pos):
 	position = pos
@@ -57,6 +58,6 @@ func _process(_delta):
 		elif Input.is_action_just_pressed("hard_note7"): add_to_scale("G")
 
 func _on_body_entered(_body):
-	#hide()
+	hide()
 	hit.emit()
 	#collision.set_deferred("disabled", true)

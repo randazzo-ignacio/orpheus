@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmv3cf26kurp1"
-path="res://.godot/imported/lira-miss.svg-7f4d09da002ddf0248f3816dda93043f.ctex"
+uid="uid://bcevxgwejuugv"
+path="res://.godot/imported/lyre-base.svg-45cf7941c8c9a19c13ad2cf20fa479e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/2d/sprites/lira/lira-miss.svg"
-dest_files=["res://.godot/imported/lira-miss.svg-7f4d09da002ddf0248f3816dda93043f.ctex"]
+source_file="res://art/2d/sprites/lyre/lyre-base.svg"
+dest_files=["res://.godot/imported/lyre-base.svg-45cf7941c8c9a19c13ad2cf20fa479e2.ctex"]
 
 [params]
 

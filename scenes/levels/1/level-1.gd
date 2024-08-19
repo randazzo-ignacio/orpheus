@@ -1,7 +1,6 @@
 extends Node
 
 @export var enemy_scene :PackedScene
-@export var orpheus_projectile :PackedScene
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
 @onready var player = $Player
@@ -10,9 +9,11 @@ extends Node
 @onready var aim_line = $aim_line
 @onready var aim_raycast = $aim_raycast
 @onready var screen_size = get_viewport().get_visible_rect().end
-var player_speed = 400
+@onready var player_speed = 400
+@onready var enemy_distance = player_speed * (enemy_timer.wait_time)
 
 func game_start():
+	enemy_walker_spawn.position.x += enemy_distance
 	player.start(player_spawn.position)
 	player.start_moving()
 	enemy_timer.start()
@@ -46,10 +47,18 @@ func update_raycast():
 	aim_raycast.target_position = get_screen_edge(mouse_target, aim_raycast.position, 1) - aim_raycast.position
 	aim_line.add_point(aim_raycast.get_collision_point())
 
+
+
+func player_move(delta):
+	player.position.x += player_speed * delta
+
+func _physics_process(delta):
+	player_move(delta)
+
 func shoot_projectile(angle):
 	if player.shot_ready and Input.is_action_just_pressed("fire"):
 		player.shot_ready = false
-		var proj = orpheus_projectile.instantiate()
+		var proj = player.orpheus_projectile.instantiate()
 		proj.proj_scale = player.current_scale
 		player.current_scale = ""
 		var mouse_target = get_viewport().get_mouse_position() + (player.position - player_spawn.position)
@@ -58,12 +67,6 @@ func shoot_projectile(angle):
 		proj.rotation = angle
 		proj.position = player.position
 
-func player_move(delta):
-	player.position.x += player_speed * delta
-
-func _physics_process(delta):
-	player_move(delta)
-
 func _process(_delta):
 	update_raycast()
 	shoot_projectile(get_raycast_angle())
@@ -71,6 +74,7 @@ func _process(_delta):
 func _on_enemy_timer_timeout():
 	var enemy = enemy_scene.instantiate()
 	enemy.position = enemy_walker_spawn.position
-	var velocity = Vector2(-150.0, 0.0)
+	var velocity = Vector2(0.0, 0.0)
 	enemy.linear_velocity = velocity
 	add_child(enemy)
+	enemy_walker_spawn.position.x += enemy_distance

@@ -1,6 +1,13 @@
 extends Node
 
-var easy_scales = ["ADFG", "GFDA", "GADF", "FADG"]
-var easy_shield = "AGDF"
-var hard_scales = ["CABDEFG", "ABCDEFG", "GFEDCBA", "ADFGCBE"]
-var hard_shield = "ACEFDBG"
+var easy_scales = 	["AGDF", # Shield
+					 "ADFG", # Spider
+					 "GFDA", # Bat
+					 "GADF", # Serpent
+					 "FADG"] # Dog
+
+var hard_scales = 	["ACEFDBG", # Shield
+					 "CABDEFG", # Spider
+					 "ABCDEFG", # Bat
+					 "GFEDCBA", # Serpent
+					 "ADFGCBE"] # Dog
