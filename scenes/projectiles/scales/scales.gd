@@ -1,6 +1,6 @@
 extends Node
 
-var scales_array = Array()
-
-func _ready():
-	scales_array.append("AB")
+var easy_scales = ["ADFG", "GFDA", "GADF", "FADG"]
+var easy_shield = "AGDF"
+var hard_scales = ["CABDEFG", "ABCDEFG", "GFEDCBA", "ADFGCBE"]
+var hard_shield = "ACEFDBG"
