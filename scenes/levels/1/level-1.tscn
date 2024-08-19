@@ -1,9 +1,18 @@
-[gd_scene load_steps=7 format=3 uid="uid://didbf7ik11kx0"]
+[gd_scene load_steps=14 format=3 uid="uid://didbf7ik11kx0"]
 
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="1_l2o0w"]
 [ext_resource type="Script" path="res://scenes/levels/1/level-1.gd" id="1_ligi3"]
 [ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="2_upuh7"]
 [ext_resource type="PackedScene" uid="uid://c0p3isg4x71cp" path="res://scenes/projectiles/orpheus/orpheus-projectile.tscn" id="3_qd2rf"]
+[ext_resource type="Texture2D" uid="uid://bxw6bussvcfl1" path="res://art/2d/backgrounds/lvl1/1-background.png" id="5_woftx"]
+[ext_resource type="Texture2D" uid="uid://2cp4yml1i1qc" path="res://art/2d/backgrounds/lvl1/2-midback.png" id="6_0b5y6"]
+[ext_resource type="Texture2D" uid="uid://iyae4u758dgh" path="res://art/2d/backgrounds/lvl1/3-midback.png" id="7_60dop"]
+[ext_resource type="Texture2D" uid="uid://c75grbjp8gsy1" path="res://art/2d/backgrounds/lvl1/4-floor.png" id="8_2y4ad"]
+[ext_resource type="Texture2D" uid="uid://bbt2xuw41gmlj" path="res://art/2d/backgrounds/lvl1/5-front.png" id="9_cib6p"]
+[ext_resource type="Texture2D" uid="uid://xbhco0et74ij" path="res://art/2d/backgrounds/lvl1/6-water.png" id="10_iqbc8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_88kuj"]
+size = Vector2(10, 1100)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qimnj"]
 size = Vector2(10, 1100)
@@ -17,7 +26,41 @@ enemy_scene = ExtResource("2_upuh7")
 orpheus_projectile = ExtResource("3_qd2rf")
 
 [node name="Player" parent="." instance=ExtResource("1_l2o0w")]
-position = Vector2(-112, 968)
+position = Vector2(180, 850)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+offset = Vector2(780, -310)
+
+[node name="wall_right" type="CharacterBody2D" parent="Player"]
+position = Vector2(1740, -310)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_right"]
+shape = SubResource("RectangleShape2D_88kuj")
+
+[node name="wall_left" type="CharacterBody2D" parent="Player"]
+position = Vector2(-180, -310)
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_left"]
+shape = SubResource("RectangleShape2D_qimnj")
+
+[node name="wall_top" type="CharacterBody2D" parent="Player"]
+position = Vector2(780, -850)
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_top"]
+shape = SubResource("RectangleShape2D_lbytl")
+
+[node name="wall_bot" type="CharacterBody2D" parent="Player"]
+position = Vector2(780, 230)
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_bot"]
+shape = SubResource("RectangleShape2D_lbytl")
 
 [node name="enemy_timer" type="Timer" parent="."]
 wait_time = 3.0
@@ -26,49 +69,70 @@ wait_time = 3.0
 position = Vector2(2000, 1000)
 
 [node name="player_spawn" type="Marker2D" parent="."]
-position = Vector2(200, 950)
+position = Vector2(180, 850)
 
 [node name="aim_raycast" type="RayCast2D" parent="."]
 position = Vector2(128, 112)
 
 [node name="aim_line" type="Line2D" parent="."]
 
-[node name="walls" type="Node" parent="."]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 
-[node name="wall_right" type="RigidBody2D" parent="walls"]
-position = Vector2(0, 540)
-collision_mask = 0
-gravity_scale = 0.0
-metadata/_edit_group_ = true
+[node name="ParallaxLayer1" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(5120, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/wall_right"]
-shape = SubResource("RectangleShape2D_qimnj")
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("5_woftx")
+centered = false
+offset = Vector2(-50, -50)
 
-[node name="wall_right2" type="RigidBody2D" parent="walls"]
-position = Vector2(1920, 540)
-collision_mask = 0
-gravity_scale = 0.0
-metadata/_edit_group_ = true
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(5120, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/wall_right2"]
-shape = SubResource("RectangleShape2D_qimnj")
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("6_0b5y6")
+centered = false
+offset = Vector2(-50, -50)
 
-[node name="wall_top" type="RigidBody2D" parent="walls"]
-position = Vector2(960, 0)
-collision_mask = 0
-gravity_scale = 0.0
-metadata/_edit_group_ = true
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(5120, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/wall_top"]
-shape = SubResource("RectangleShape2D_lbytl")
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_60dop")
+centered = false
+offset = Vector2(-50, -50)
 
-[node name="wall_top2" type="RigidBody2D" parent="walls"]
-position = Vector2(960, 1080)
-collision_mask = 0
-gravity_scale = 0.0
-metadata/_edit_group_ = true
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(5120, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/wall_top2"]
-shape = SubResource("RectangleShape2D_lbytl")
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
+scale = Vector2(0.6, 0.2)
+texture = ExtResource("8_2y4ad")
+centered = false
+offset = Vector2(-50, 3500)
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(5120, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("9_cib6p")
+centered = false
+offset = Vector2(-50, 800)
+
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxBackground"]
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6"]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("10_iqbc8")
+centered = false
+offset = Vector2(-50, -50)
 
 [connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]
