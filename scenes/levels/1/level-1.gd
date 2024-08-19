@@ -22,7 +22,7 @@ func game_over():
 
 func _ready():
 	aim_raycast.position = player.position
-	aim_line.set_default_color(Color(0.0,220.0,20.0, 1.0))
+	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.5))
 	aim_line.width = 5.0
 	aim_line.add_point(aim_raycast.position)
 	game_start()
@@ -38,7 +38,7 @@ func update_raycast():
 	aim_line.remove_point(0)
 	aim_line.remove_point(1)
 	aim_line.add_point(aim_raycast.position)
-	var mouse_target = get_viewport().get_mouse_position()
+	var mouse_target = get_viewport().get_mouse_position() + (aim_raycast.position - player_spawn.position)
 	aim_raycast.target_position = get_screen_edge(mouse_target, aim_raycast.position) - aim_raycast.position
 	aim_line.add_point(aim_raycast.get_collision_point())
 
