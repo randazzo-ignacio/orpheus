@@ -56,7 +56,7 @@ func _process(_delta):
 		elif Input.is_action_just_pressed("hard_note6"): add_to_scale("F")
 		elif Input.is_action_just_pressed("hard_note7"): add_to_scale("G")
 
-func _on_body_entered(body):
-	hide()
+func _on_body_entered(_body):
+	#hide()
 	hit.emit()
-	collision.set_deferred("disabled", true)
+	#collision.set_deferred("disabled", true)

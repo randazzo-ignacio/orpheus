@@ -8,6 +8,10 @@ func _ready():
 func _process(_delta):
 	debug.text = str(self.linear_velocity)
 
+func print_test(text):
+	print("spider print test: " + text)
 
-#func _on_body_entered(body):
-#	queue_free()
+func _on_body_entered(body):
+	print("spider print")
+	body.print_test()
+	queue_free()

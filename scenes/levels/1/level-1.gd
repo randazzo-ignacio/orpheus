@@ -38,8 +38,9 @@ func get_raycast_angle():
 
 func update_raycast():
 	aim_raycast.position = player.position
-	aim_line.remove_point(0)
-	aim_line.remove_point(1)
+	if (aim_line.points.size() == 2): aim_line.remove_point(1)
+	if (aim_line.points.size() == 1): aim_line.remove_point(0)
+	
 	aim_line.add_point(aim_raycast.position)
 	var mouse_target = get_viewport().get_mouse_position() + (aim_raycast.position - player_spawn.position)
 	aim_raycast.target_position = get_screen_edge(mouse_target, aim_raycast.position, 1) - aim_raycast.position
@@ -48,8 +49,9 @@ func update_raycast():
 func shoot_projectile(angle):
 	if player.shot_ready and Input.is_action_just_pressed("fire"):
 		player.shot_ready = false
-		player.current_scale = ""
 		var proj = orpheus_projectile.instantiate()
+		proj.proj_scale = player.current_scale
+		player.current_scale = ""
 		var mouse_target = get_viewport().get_mouse_position() + (player.position - player_spawn.position)
 		proj.destination = get_screen_edge(mouse_target, player.position, 10)
 		add_child(proj)
@@ -71,4 +73,4 @@ func _on_enemy_timer_timeout():
 	enemy.position = enemy_walker_spawn.position
 	var velocity = Vector2(-150.0, 0.0)
 	enemy.linear_velocity = velocity
-	#add_child(enemy)
+	add_child(enemy)

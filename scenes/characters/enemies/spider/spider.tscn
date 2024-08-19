@@ -31,7 +31,6 @@ animations = [{
 size = Vector2(129, 80)
 
 [node name="Spider" type="RigidBody2D"]
-collision_mask = 0
 gravity_scale = 0.0
 script = ExtResource("1_ygpfn")
 metadata/_edit_group_ = true

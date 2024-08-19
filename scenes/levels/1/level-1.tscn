@@ -66,7 +66,7 @@ shape = SubResource("RectangleShape2D_lbytl")
 wait_time = 3.0
 
 [node name="enemy_walker_spawn" type="Marker2D" parent="."]
-position = Vector2(2000, 1000)
+position = Vector2(2000, 850)
 
 [node name="player_spawn" type="Marker2D" parent="."]
 position = Vector2(180, 850)
@@ -130,6 +130,7 @@ offset = Vector2(-50, 800)
 [node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxBackground"]
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6"]
+position = Vector2(16000, 450)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("10_iqbc8")
 centered = false
