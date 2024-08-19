@@ -12,8 +12,8 @@ dest_files=["res://.godot/imported/6-percu.mp3-775f2b6c38f34fd1dc458a8690348607.
 
 [params]
 
-loop=false
-loop_offset=0
-bpm=0
+loop=true
+loop_offset=0.0
+bpm=0.0
 beat_count=0
 bar_beats=4
