@@ -1,11 +1,17 @@
 extends RigidBody2D
 
+@export var easy_mode = true
+
 @onready var debug = $DEBUG
 @onready var easy_scale = $Scales.easy_scales[1]
 @onready var hard_scale = $Scales.hard_scales[1]
 @onready var collision = $CollisionShape2D
+@onready var easy_notes = $easy_notes
+@onready var hard_notes = $hard_notes
 
 func _ready():
+	easy_notes.visible = easy_mode
+	hard_notes.visible = !easy_mode
 	walk()
 
 func _process(_delta):
@@ -16,6 +22,8 @@ func walk():
 
 func die():
 	collision.set_deferred("disabled", true)
+	easy_notes.visible = false
+	hard_notes.visible = false
 	$AnimatedSprite2D.play("sleep")
 	await get_tree().create_timer(1.0).timeout
 	queue_free()

@@ -1,10 +1,17 @@
-[gd_scene load_steps=8 format=3 uid="uid://do0irpsp32ynl"]
+[gd_scene load_steps=15 format=3 uid="uid://do0irpsp32ynl"]
 
 [ext_resource type="Texture2D" uid="uid://57cm0rldn4pk" path="res://art/2d/characters/spider/spider-1.svg" id="1_rptwc"]
 [ext_resource type="Script" path="res://scenes/characters/enemies/spider/spider.gd" id="1_ygpfn"]
+[ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="2_2cti4"]
 [ext_resource type="Texture2D" uid="uid://cfwany146400p" path="res://art/2d/characters/spider/spider-2.svg" id="2_3tjwx"]
 [ext_resource type="Texture2D" uid="uid://d1hg5i4j7vx5p" path="res://art/2d/characters/spider/spider-sleep.svg" id="3_74pbw"]
+[ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="3_kuyju"]
+[ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="4_wuclk"]
+[ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="5_pluti"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/projectiles/scales/scales.tscn" id="5_vyyba"]
+[ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="6_khpkw"]
+[ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="7_g1it3"]
+[ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="8_82s5o"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dbhyi"]
 animations = [{
@@ -34,7 +41,66 @@ size = Vector2(129, 80)
 [node name="Spider" type="RigidBody2D"]
 gravity_scale = 0.0
 script = ExtResource("1_ygpfn")
-metadata/_edit_group_ = true
+
+[node name="easy_notes" type="Sprite2D" parent="."]
+visible = false
+
+[node name="A" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_2cti4")
+
+[node name="D" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_kuyju")
+
+[node name="F" type="Sprite2D" parent="easy_notes"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_wuclk")
+
+[node name="G" type="Sprite2D" parent="easy_notes"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_pluti")
+
+[node name="hard_notes" type="Sprite2D" parent="."]
+
+[node name="C" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_khpkw")
+
+[node name="A" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_2cti4")
+
+[node name="B" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g1it3")
+
+[node name="D" type="Sprite2D" parent="hard_notes"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_kuyju")
+
+[node name="E" type="Sprite2D" parent="hard_notes"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_82s5o")
+
+[node name="F" type="Sprite2D" parent="hard_notes"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_wuclk")
+
+[node name="G" type="Sprite2D" parent="hard_notes"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_pluti")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.3, 0.3)
@@ -48,10 +114,11 @@ shape = SubResource("RectangleShape2D_78j5f")
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
 
 [node name="DEBUG" type="RichTextLabel" parent="."]
+visible = false
 offset_left = -115.0
-offset_top = -87.0
+offset_top = -112.0
 offset_right = 116.0
-offset_bottom = -41.0
+offset_bottom = -66.0
 
 [node name="Scales" parent="." instance=ExtResource("5_vyyba")]
 
