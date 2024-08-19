@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c0p3isg4x71cp" path="res://scenes/projectiles/orpheus/orpheus-projectile.tscn" id="2_e6my6"]
 [ext_resource type="Texture2D" uid="uid://b74gij3428yvo" path="res://art/2d/characters/orpheus/orpheus-1.svg" id="2_p732i"]
 [ext_resource type="Texture2D" uid="uid://byhqfg4swpgjt" path="res://art/2d/characters/orpheus/orpheus-2.svg" id="3_j41jf"]
-[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/projectiles/scales/scales.tscn" id="4_modn4"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="4_modn4"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
 animations = [{

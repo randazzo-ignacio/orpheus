@@ -1,7 +1,8 @@
-[gd_scene load_steps=13 format=3 uid="uid://didbf7ik11kx0"]
+[gd_scene load_steps=14 format=3 uid="uid://didbf7ik11kx0"]
 
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="1_l2o0w"]
 [ext_resource type="Script" path="res://scenes/levels/1/level-1.gd" id="1_ligi3"]
+[ext_resource type="PackedScene" uid="uid://c0c8rrb3d466y" path="res://scenes/configs/game_config/game_config.tscn" id="2_4qdjo"]
 [ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="2_upuh7"]
 [ext_resource type="Texture2D" uid="uid://bxw6bussvcfl1" path="res://art/2d/backgrounds/lvl1/1-background.png" id="5_woftx"]
 [ext_resource type="Texture2D" uid="uid://2cp4yml1i1qc" path="res://art/2d/backgrounds/lvl1/2-midback.png" id="6_0b5y6"]
@@ -21,7 +22,8 @@ size = Vector2(2000, 10)
 
 [node name="Level-1" type="Node"]
 script = ExtResource("1_ligi3")
-enemy_scene = ExtResource("2_upuh7")
+game_config_scene = ExtResource("2_4qdjo")
+spider_scene = ExtResource("2_upuh7")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 

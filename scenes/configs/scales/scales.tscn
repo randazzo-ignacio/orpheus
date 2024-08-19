@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://dxvj7d0u0fwvw"]
 
-[ext_resource type="Script" path="res://scenes/projectiles/scales/scales.gd" id="1_pnt07"]
+[ext_resource type="Script" path="res://scenes/configs/scales/scales.gd" id="1_pnt07"]
 
 [node name="Scales" type="Node"]
 script = ExtResource("1_pnt07")

@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="3_kuyju"]
 [ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="4_wuclk"]
 [ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="5_pluti"]
-[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/projectiles/scales/scales.tscn" id="5_vyyba"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="5_vyyba"]
 [ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="6_khpkw"]
 [ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="7_g1it3"]
 [ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="8_82s5o"]

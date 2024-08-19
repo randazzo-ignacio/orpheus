@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0c8rrb3d466y"]
+
+[ext_resource type="Script" path="res://scenes/configs/game_config/game_config.gd" id="1_8ib31"]
+
+[node name="GameConfig" type="Node"]
+script = ExtResource("1_8ib31")

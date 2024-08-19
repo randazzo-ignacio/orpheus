@@ -1,6 +1,8 @@
 extends Node
 
-@export var enemy_scene :PackedScene
+@export var game_config_scene :PackedScene
+@onready var game_config = game_config_scene.instantiate()
+@export var spider_scene :PackedScene
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
 @onready var player = $Player
@@ -22,6 +24,7 @@ func game_over():
 	enemy_timer.stop()
 
 func _ready():
+	game_config.easy_mode = false
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))
 	aim_line.width = 5.0
@@ -70,9 +73,10 @@ func _process(_delta):
 	shoot_projectile(get_raycast_angle())
 
 func _on_enemy_timer_timeout():
-	var enemy = enemy_scene.instantiate()
-	enemy.position = enemy_walker_spawn.position
+	var spider = spider_scene.instantiate()
+	spider.easy_mode = game_config.easy_mode
+	spider.position = enemy_walker_spawn.position
 	var velocity = Vector2(0.0, 0.0)
-	enemy.linear_velocity = velocity
-	add_child(enemy)
+	spider.linear_velocity = velocity
+	add_child(spider)
 	enemy_walker_spawn.position.x += enemy_distance
