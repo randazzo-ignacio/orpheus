@@ -1,7 +1,39 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97 139">
-  <defs>
-    <style>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Capa_1"
+   data-name="Capa 1"
+   viewBox="0 0 89.099998 133.84"
+   version="1.1"
+   sodipodi:docname="projectile-hades.svg"
+   width="89.099998"
+   height="133.84"
+   inkscape:version="1.3.2 (091e20ef0f, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview22"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.4329897"
+     inkscape:cx="41.101695"
+     inkscape:cy="66.995763"
+     inkscape:window-width="476"
+     inkscape:window-height="1044"
+     inkscape:window-x="480"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Capa_1" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">
       .cls-1 {
         fill: #adc1e9;
       }
@@ -75,26 +107,158 @@
       }
     </style>
   </defs>
-  <rect class="cls-16" x="60.92" y="117.2" width="17.82" height="19.12"/>
-  <rect class="cls-11" x="43.1" y="117.2" width="17.82" height="19.12"/>
-  <rect class="cls-9" x="78.74" y="98.08" width="17.82" height="19.12"/>
-  <rect class="cls-3" x="60.92" y="98.08" width="17.82" height="19.12"/>
-  <rect class="cls-15" x="43.1" y="98.08" width="17.82" height="19.12"/>
-  <rect class="cls-17" x="25.28" y="98.08" width="17.82" height="19.12"/>
-  <rect class="cls-12" x="7.46" y="98.08" width="17.82" height="19.12"/>
-  <rect class="cls-5" x="78.74" y="78.96" width="17.82" height="19.12"/>
-  <rect class="cls-13" x="60.92" y="78.96" width="17.82" height="19.12"/>
-  <rect class="cls-8" x="43.1" y="78.96" width="17.82" height="19.12"/>
-  <rect class="cls-13" x="25.28" y="78.96" width="17.82" height="19.12"/>
-  <rect class="cls-2" x="7.46" y="78.96" width="17.82" height="19.12"/>
-  <rect class="cls-5" x="60.92" y="59.84" width="17.82" height="19.12"/>
-  <rect class="cls-4" x="43.1" y="59.84" width="17.82" height="19.12"/>
-  <rect class="cls-7" x="25.28" y="59.84" width="17.82" height="19.12"/>
-  <rect class="cls-5" x="60.92" y="40.72" width="17.82" height="19.12"/>
-  <rect class="cls-4" x="43.1" y="40.72" width="17.82" height="19.12"/>
-  <rect class="cls-6" x="25.28" y="40.72" width="17.82" height="19.12"/>
-  <rect class="cls-10" x="43.1" y="21.6" width="17.82" height="19.12"/>
-  <rect class="cls-14" x="25.28" y="21.6" width="17.82" height="19.12"/>
-  <rect class="cls-1" x="7.46" y="21.6" width="17.82" height="19.12"/>
-  <rect class="cls-5" x="7.46" y="2.48" width="17.82" height="19.12"/>
+  <rect
+     class="cls-16"
+     x="53.459999"
+     y="114.71999"
+     width="17.82"
+     height="19.120001"
+     id="rect1" />
+  <rect
+     class="cls-11"
+     x="35.639999"
+     y="114.71999"
+     width="17.82"
+     height="19.120001"
+     id="rect2" />
+  <rect
+     class="cls-9"
+     x="71.279999"
+     y="95.599998"
+     width="17.82"
+     height="19.120001"
+     id="rect3" />
+  <rect
+     class="cls-3"
+     x="53.459999"
+     y="95.599998"
+     width="17.82"
+     height="19.120001"
+     id="rect4" />
+  <rect
+     class="cls-15"
+     x="35.639999"
+     y="95.599998"
+     width="17.82"
+     height="19.120001"
+     id="rect5" />
+  <rect
+     class="cls-17"
+     x="17.82"
+     y="95.599998"
+     width="17.82"
+     height="19.120001"
+     id="rect6" />
+  <rect
+     class="cls-12"
+     x="0"
+     y="95.599998"
+     width="17.82"
+     height="19.120001"
+     id="rect7" />
+  <rect
+     class="cls-5"
+     x="71.279999"
+     y="76.479996"
+     width="17.82"
+     height="19.120001"
+     id="rect8" />
+  <rect
+     class="cls-13"
+     x="53.459999"
+     y="76.479996"
+     width="17.82"
+     height="19.120001"
+     id="rect9" />
+  <rect
+     class="cls-8"
+     x="35.639999"
+     y="76.479996"
+     width="17.82"
+     height="19.120001"
+     id="rect10" />
+  <rect
+     class="cls-13"
+     x="17.82"
+     y="76.479996"
+     width="17.82"
+     height="19.120001"
+     id="rect11" />
+  <rect
+     class="cls-2"
+     x="0"
+     y="76.479996"
+     width="17.82"
+     height="19.120001"
+     id="rect12" />
+  <rect
+     class="cls-5"
+     x="53.459999"
+     y="57.360001"
+     width="17.82"
+     height="19.120001"
+     id="rect13" />
+  <rect
+     class="cls-4"
+     x="35.639999"
+     y="57.360001"
+     width="17.82"
+     height="19.120001"
+     id="rect14" />
+  <rect
+     class="cls-7"
+     x="17.82"
+     y="57.360001"
+     width="17.82"
+     height="19.120001"
+     id="rect15" />
+  <rect
+     class="cls-5"
+     x="53.459999"
+     y="38.240002"
+     width="17.82"
+     height="19.120001"
+     id="rect16" />
+  <rect
+     class="cls-4"
+     x="35.639999"
+     y="38.240002"
+     width="17.82"
+     height="19.120001"
+     id="rect17" />
+  <rect
+     class="cls-6"
+     x="17.82"
+     y="38.240002"
+     width="17.82"
+     height="19.120001"
+     id="rect18" />
+  <rect
+     class="cls-10"
+     x="35.639999"
+     y="19.120001"
+     width="17.82"
+     height="19.120001"
+     id="rect19" />
+  <rect
+     class="cls-14"
+     x="17.82"
+     y="19.120001"
+     width="17.82"
+     height="19.120001"
+     id="rect20" />
+  <rect
+     class="cls-1"
+     x="0"
+     y="19.120001"
+     width="17.82"
+     height="19.120001"
+     id="rect21" />
+  <rect
+     class="cls-5"
+     x="0"
+     y="0"
+     width="17.82"
+     height="19.120001"
+     id="rect22" />
 </svg>
