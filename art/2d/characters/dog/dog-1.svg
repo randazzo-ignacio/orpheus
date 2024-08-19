@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1211 984">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #372d30;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-56, .cls-57, .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63, .cls-64, .cls-65, .cls-66 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #64301f;
+      }
+
+      .cls-3 {
+        fill: #ea0906;
+      }
+
+      .cls-4 {
+        fill: #8e553c;
+      }
+
+      .cls-5 {
+        fill: #855c4e;
+      }
+
+      .cls-6 {
+        fill: #332326;
+      }
+
+      .cls-7 {
+        fill: #323131;
+      }
+
+      .cls-8 {
+        fill: #56220f;
+      }
+
+      .cls-9 {
+        fill: #612c16;
+      }
+
+      .cls-10 {
+        fill: #282626;
+      }
+
+      .cls-11 {
+        fill: #a67783;
+      }
+
+      .cls-12 {
+        fill: #661429;
+      }
+
+      .cls-13 {
+        fill: #51200f;
+      }
+
+      .cls-14 {
+        fill: #5a453d;
+      }
+
+      .cls-15 {
+        fill: #ff7531;
+      }
+
+      .cls-16 {
+        fill: #67321e;
+      }
+
+      .cls-17 {
+        fill: #89533b;
+      }
+
+      .cls-18 {
+        fill: #343231;
+      }
+
+      .cls-19 {
+        fill: #4a1a0b;
+      }
+
+      .cls-20 {
+        fill: #ff884c;
+      }
+
+      .cls-21 {
+        fill: #363231;
+      }
+
+      .cls-22 {
+        fill: #5d2a1a;
+      }
+
+      .cls-23 {
+        fill: #4c1a18;
+      }
+
+      .cls-24 {
+        fill: #783533;
+      }
+
+      .cls-25 {
+        fill: #621227;
+      }
+
+      .cls-26 {
+        fill: #622f1e;
+      }
+
+      .cls-27 {
+        fill: #743c22;
+      }
+
+      .cls-28 {
+        fill: #54200e;
+      }
+
+      .cls-29 {
+        fill: #6b3725;
+      }
+
+      .cls-30 {
+        fill: #6c341b;
+      }
+
+      .cls-31 {
+        fill: #8a543c;
+      }
+
+      .cls-32 {
+        fill: #8c573f;
+      }
+
+      .cls-33 {
+        fill: #82513c;
+      }
+
+      .cls-34 {
+        fill: #d70607;
+      }
+
+      .cls-35 {
+        fill: #8f5362;
+      }
+
+      .cls-36 {
+        fill: #4e1725;
+      }
+
+      .cls-37 {
+        fill: #651328;
+      }
+
+      .cls-38 {
+        fill: #8c563e;
+      }
+
+      .cls-39 {
+        fill: #221f1f;
+      }
+
+      .cls-40 {
+        fill: #570f20;
+      }
+
+      .cls-41 {
+        fill: #4e2d22;
+      }
+
+      .cls-42 {
+        fill: #6a331a;
+      }
+
+      .cls-43 {
+        fill: #5e2b1b;
+      }
+
+      .cls-44 {
+        fill: #75402c;
+      }
+
+      .cls-45 {
+        fill: #8e5a42;
+      }
+
+      .cls-46 {
+        fill: #f50;
+      }
+
+      .cls-47 {
+        fill: #5f2c1c;
+      }
+
+      .cls-48 {
+        fill: #8d5840;
+      }
+
+      .cls-49 {
+        fill: #7c3b35;
+      }
+
+      .cls-50 {
+        fill: #39060e;
+      }
+
+      .cls-51 {
+        fill: #935539;
+      }
+
+      .cls-52 {
+        fill: #8e5941;
+      }
+
+      .cls-53 {
+        fill: #632f1e;
+      }
+
+      .cls-54 {
+        fill: #5c392d;
+      }
+
+      .cls-55 {
+        fill: #9f735f;
+      }
+
+      .cls-56 {
+        fill: #6a341e;
+      }
+
+      .cls-57 {
+        fill: #ea0707;
+      }
+
+      .cls-58 {
+        fill: #794e3b;
+      }
+
+      .cls-59 {
+        fill: #86533d;
+      }
+
+      .cls-60 {
+        fill: #76412d;
+      }
+
+      .cls-61 {
+        fill: #9a6573;
+      }
+
+      .cls-62 {
+        fill: #5d1124;
+      }
+
+      .cls-63 {
+        fill: #323030;
+      }
+
+      .cls-64 {
+        fill: #7c4f3b;
+      }
+
+      .cls-65 {
+        fill: #ff7530;
+      }
+
+      .cls-66 {
+        fill: #834e37;
+      }
+    </style>
+  </defs>
+  <rect class="cls-38" x="459.17" y="821.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="821.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="805.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="805.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="790.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="790.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="790.2" width="19.63" height="15.6"/>
+  <rect class="cls-42" x="302.14" y="790.2" width="19.63" height="15.6"/>
+  <rect class="cls-29" x="714.34" y="774.6" width="19.63" height="15.6"/>
+  <rect class="cls-66" x="694.71" y="774.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="774.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="774.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="774.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="759" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="759" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="759" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="733.97" y="743.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="743.4" width="19.63" height="15.6"/>
+  <rect class="cls-19" x="675.09" y="743.4" width="19.63" height="15.6"/>
+  <rect class="cls-13" x="655.46" y="743.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="743.4" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="743.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="733.97" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="675.09" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="478.8" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="727.8" width="19.63" height="15.6"/>
+  <rect class="cls-32" x="733.97" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-9" x="694.71" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="675.09" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="712.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-16" x="694.71" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="675.09" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-54" x="655.46" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="696.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="694.71" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="675.09" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="681" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-8" x="675.09" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="665.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="616.2" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="649.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="616.2" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="634.2" width="19.63" height="15.6"/>
+  <rect class="cls-20" x="871.37" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-45" x="675.09" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="616.2" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-41" x="596.57" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-5" x="518.06" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-26" x="498.43" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="419.91" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="400.29" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="361.03" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="618.6" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="871.37" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="851.74" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="832.11" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="616.2" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="596.57" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="557.31" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-31" x="419.91" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="400.29" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="380.66" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="361.03" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="341.4" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="603" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="871.37" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="851.74" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="832.11" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-15" x="812.49" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="655.46" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="616.2" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="596.57" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="400.29" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="380.66" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="361.03" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="587.4" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="871.37" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="851.74" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="832.11" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="812.49" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="635.83" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-28" x="616.2" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="380.66" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="361.03" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="321.77" y="571.8" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="851.74" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="832.11" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-65" x="812.49" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="733.97" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-43" x="380.66" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="361.03" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="556.2" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="832.11" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-4" x="812.49" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="361.03" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="540.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="812.49" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="792.86" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="773.23" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-52" x="753.6" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-44" x="361.03" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="525" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="792.86" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="773.23" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="753.6" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="733.97" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="509.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="733.97" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="714.34" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-11" x="243.26" y="493.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="733.97" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-37" x="262.89" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-62" x="243.26" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-35" x="223.63" y="478.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="733.97" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="714.34" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="694.71" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="675.09" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="655.46" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="321.77" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="282.51" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="262.89" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-40" x="243.26" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="223.63" y="462.6" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="675.09" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="655.46" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="635.83" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="616.2" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="576.94" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="557.31" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="537.69" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="518.06" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="498.43" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-22" x="341.4" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-27" x="321.77" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="302.14" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="282.51" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="262.89" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-25" x="243.26" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="223.63" y="447" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="635.83" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="616.2" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="596.57" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="579.94" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="560.31" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="540.69" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="521.06" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="501.43" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="478.8" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-56" x="341.4" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="321.77" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-3" x="302.14" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="282.51" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="262.89" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="243.26" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-61" x="223.63" y="431.4" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="576.94" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-30" x="557.31" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-60" x="478.8" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="459.17" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-46" x="341.4" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-57" x="321.77" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-34" x="302.14" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="282.51" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-49" x="262.89" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="243.26" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-57" x="223.63" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="204" y="415.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="439.54" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-2" x="361.03" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-51" x="341.4" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="321.77" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="302.14" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="282.51" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="243.26" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-57" x="223.63" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="204" y="400.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="419.91" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="380.66" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="361.03" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="341.4" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="321.77" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="302.14" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="282.51" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-33" x="243.26" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="223.63" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="204" y="384.6" width="19.63" height="15.6"/>
+  <rect class="cls-48" x="419.91" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-17" x="380.66" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-18" x="361.03" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-64" x="341.4" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-59" x="321.77" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="302.14" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-53" x="282.51" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-47" x="262.89" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="243.26" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="223.63" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-14" x="204" y="369" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="400.29" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="361.03" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="341.4" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="321.77" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="302.14" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="282.51" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="243.26" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="223.63" y="353.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="361.03" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="341.4" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="321.77" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="302.14" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-21" x="282.51" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="243.26" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="223.63" y="337.8" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="361.03" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="341.4" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-63" x="321.77" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="302.14" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="282.51" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="243.26" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-23" x="223.63" y="322.2" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-6" x="361.03" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="341.4" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="321.77" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="302.14" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="282.51" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="243.26" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-55" x="223.63" y="306.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="361.03" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="341.4" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="321.77" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="302.14" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="282.51" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="262.89" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-38" x="243.26" y="291" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="361.03" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="341.4" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-58" x="302.14" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-24" x="282.51" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-39" x="262.89" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-39" x="243.26" y="275.4" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="259.8" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="361.03" y="259.8" width="19.63" height="15.6"/>
+  <rect class="cls-1" x="282.51" y="259.8" width="19.63" height="15.6"/>
+  <rect class="cls-36" x="262.89" y="259.8" width="19.63" height="15.6"/>
+  <rect class="cls-39" x="243.26" y="259.8" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="380.66" y="244.2" width="19.63" height="15.6"/>
+  <rect class="cls-50" x="361.03" y="244.2" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="282.51" y="244.2" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="262.89" y="244.2" width="19.63" height="15.6"/>
+  <rect class="cls-39" x="243.26" y="244.2" width="19.63" height="15.6"/>
+  <rect class="cls-10" x="361.03" y="228.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="282.51" y="228.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="262.89" y="228.6" width="19.63" height="15.6"/>
+  <rect class="cls-12" x="243.26" y="228.6" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="262.89" y="213" width="19.63" height="15.6"/>
+  <rect class="cls-7" x="243.26" y="213" width="19.63" height="15.6"/>
+</svg>

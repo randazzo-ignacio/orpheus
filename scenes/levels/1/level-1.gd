@@ -14,6 +14,9 @@ func game_start():
 	player.start(player_spawn.position)
 	player.start_moving()
 	enemy_timer.start()
+	$a1.play()
+	$a2.play()
+	$a3.play()
 	
 func game_over():
 	enemy_timer.stop()

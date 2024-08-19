@@ -20,6 +20,7 @@ orpheus_projectile = ExtResource("3_qd2rf")
 position = Vector2(-112, 968)
 
 [node name="enemy_timer" type="Timer" parent="."]
+wait_time = 3.0
 
 [node name="enemy_walker_spawn" type="Marker2D" parent="."]
 position = Vector2(2000, 1000)

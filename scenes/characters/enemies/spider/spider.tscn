@@ -1,15 +1,15 @@
 [gd_scene load_steps=7 format=3 uid="uid://do0irpsp32ynl"]
 
-[ext_resource type="Texture2D" uid="uid://57cm0rldn4pk" path="res://art/2d/characters/spider/spider-sleep-1.svg" id="1_hld0n"]
-[ext_resource type="Texture2D" uid="uid://d1hg5i4j7vx5p" path="res://art/2d/characters/spider/spider-1.svg" id="1_rptwc"]
+[ext_resource type="Texture2D" uid="uid://57cm0rldn4pk" path="res://art/2d/characters/spider/spider-1.svg" id="1_rptwc"]
 [ext_resource type="Script" path="res://scenes/characters/enemies/spider/spider.gd" id="1_ygpfn"]
 [ext_resource type="Texture2D" uid="uid://cfwany146400p" path="res://art/2d/characters/spider/spider-2.svg" id="2_3tjwx"]
+[ext_resource type="Texture2D" uid="uid://d1hg5i4j7vx5p" path="res://art/2d/characters/spider/spider-sleep.svg" id="3_74pbw"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dbhyi"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_hld0n")
+"texture": ExtResource("1_rptwc")
 }],
 "loop": true,
 "name": &"sleep",
@@ -17,7 +17,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_rptwc")
+"texture": ExtResource("3_74pbw")
 }, {
 "duration": 1.0,
 "texture": ExtResource("2_3tjwx")
