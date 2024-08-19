@@ -10,7 +10,7 @@ extends Node
 @onready var aim_line = $aim_line
 @onready var aim_raycast = $aim_raycast
 @onready var screen_size = get_viewport().get_visible_rect().end
-var player_speed = 200
+var player_speed = 400
 
 func game_start():
 	player.start(player_spawn.position)
@@ -27,11 +27,14 @@ func _ready():
 	aim_line.add_point(aim_raycast.position)
 	game_start()
 
-func get_screen_edge(target, origin):
+func get_screen_edge(target, origin, scale):
 	var direction = (target - origin).normalized()
 	var multiplier = abs(max(screen_size.x, screen_size.y))
-	var new_target = (direction*multiplier) + origin
+	var new_target = (scale*direction*multiplier) + origin
 	return new_target
+
+func get_raycast_angle():
+	return (aim_raycast.get_collision_point() - aim_raycast.position).angle()
 
 func update_raycast():
 	aim_raycast.position = player.position
@@ -39,18 +42,19 @@ func update_raycast():
 	aim_line.remove_point(1)
 	aim_line.add_point(aim_raycast.position)
 	var mouse_target = get_viewport().get_mouse_position() + (aim_raycast.position - player_spawn.position)
-	aim_raycast.target_position = get_screen_edge(mouse_target, aim_raycast.position) - aim_raycast.position
+	aim_raycast.target_position = get_screen_edge(mouse_target, aim_raycast.position, 1) - aim_raycast.position
 	aim_line.add_point(aim_raycast.get_collision_point())
 
-func shoot_projectile():
+func shoot_projectile(angle):
 	if player.shot_ready and Input.is_action_just_pressed("fire"):
 		player.shot_ready = false
 		player.current_scale = ""
 		var proj = orpheus_projectile.instantiate()
-		proj.destination = get_screen_edge(get_viewport().get_mouse_position(), player.position)
+		var mouse_target = get_viewport().get_mouse_position() + (player.position - player_spawn.position)
+		proj.destination = get_screen_edge(mouse_target, player.position, 10)
 		add_child(proj)
-		proj.rotation = projectile_rotation
-		proj.position = player_spawn.position
+		proj.rotation = angle
+		proj.position = player.position
 
 func player_move(delta):
 	player.position.x += player_speed * delta
@@ -60,7 +64,7 @@ func _physics_process(delta):
 
 func _process(_delta):
 	update_raycast()
-	shoot_projectile()
+	shoot_projectile(get_raycast_angle())
 
 func _on_enemy_timer_timeout():
 	var enemy = enemy_scene.instantiate()
