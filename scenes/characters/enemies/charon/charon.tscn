@@ -1,7 +1,8 @@
-[gd_scene load_steps=15 format=3 uid="uid://bw2t6yy5n7tce"]
+[gd_scene load_steps=16 format=3 uid="uid://bw2t6yy5n7tce"]
 
 [ext_resource type="Texture2D" uid="uid://i8jojuwds6kv" path="res://art/2d/characters/charon/charon-1.svg" id="1_qgcd1"]
 [ext_resource type="Script" path="res://scenes/characters/enemies/charon/charon.gd" id="1_y1qo7"]
+[ext_resource type="PackedScene" uid="uid://cwawvhlwat340" path="res://scenes/projectiles/charon/charon-projectile.tscn" id="2_0fd18"]
 [ext_resource type="Texture2D" uid="uid://cbexi4vtroo7o" path="res://art/2d/characters/charon/charon-sleeping-1.svg" id="2_8qb35"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="3_cu7ov"]
 [ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="4_juj62"]
@@ -39,6 +40,7 @@ height = 322.0
 [node name="Charon" type="RigidBody2D"]
 gravity_scale = 0.0
 script = ExtResource("1_y1qo7")
+projectile = ExtResource("2_0fd18")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_ikoih")
@@ -190,4 +192,7 @@ position = Vector2(40, -130)
 scale = Vector2(0.15, 0.15)
 texture = ExtResource("11_4qrii")
 
+[node name="fire_timer" type="Timer" parent="."]
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="fire_timer" to="." method="_on_fire_timer_timeout"]

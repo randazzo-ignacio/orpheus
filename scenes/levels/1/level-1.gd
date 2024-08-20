@@ -6,6 +6,7 @@ extends Node
 @export var bat_scene :PackedScene
 @export var spawn_bats = false
 @export var projectile_rotation = -PI/4
+@onready var boss = $Charon
 @onready var enemy_timer = $enemy_timer
 @onready var bat_timer = $bat_timer
 @onready var player = $Player
@@ -40,7 +41,7 @@ func win():
 
 func set_configs():
 	set_config_body(player)
-	player_speed = 1200 if game_config.debug_mode else 400
+	player_speed = 2400 if game_config.debug_mode else 400
 
 func set_config_body(body):
 	body.easy_mode = game_config.easy_mode
@@ -49,6 +50,7 @@ func set_config_body(body):
 
 func check_boss_location():
 	if (player.position.x >= player_end.position.x):
+		boss.start_firing()
 		if (player.moving): player.stop_moving()
 		return true
 	else: 

@@ -197,3 +197,6 @@ func _on_body_entered(body):
 	if(body.has_method("die")): body.die()
 	hit.emit()
 	#collision.set_deferred("disabled", true)
+
+func _on_area_entered(_area):
+	get_hit()

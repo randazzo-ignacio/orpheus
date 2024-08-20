@@ -99,6 +99,8 @@ animations = [{
 }]
 
 [node name="Player" type="Area2D"]
+collision_layer = 5
+collision_mask = 5
 script = ExtResource("1_rl372")
 orpheus_projectile = ExtResource("2_e6my6")
 
@@ -632,4 +634,5 @@ stream = ExtResource("35_58wvx")
 volume_db = 10.0
 max_polyphony = 64
 
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
