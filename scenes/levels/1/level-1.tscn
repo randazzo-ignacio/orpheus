@@ -1,9 +1,10 @@
-[gd_scene load_steps=21 format=3 uid="uid://didbf7ik11kx0"]
+[gd_scene load_steps=22 format=3 uid="uid://didbf7ik11kx0"]
 
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="1_l2o0w"]
 [ext_resource type="Script" path="res://scenes/levels/1/level-1.gd" id="1_ligi3"]
 [ext_resource type="PackedScene" uid="uid://c0c8rrb3d466y" path="res://scenes/configs/game_config/game_config.tscn" id="2_4qdjo"]
 [ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="2_upuh7"]
+[ext_resource type="PackedScene" uid="uid://32iu3fq7aylj" path="res://scenes/characters/enemies/bat/bat.tscn" id="4_kr6vh"]
 [ext_resource type="Texture2D" uid="uid://bxw6bussvcfl1" path="res://art/2d/backgrounds/lvl1/1-background.png" id="5_woftx"]
 [ext_resource type="Texture2D" uid="uid://2cp4yml1i1qc" path="res://art/2d/backgrounds/lvl1/2-midback.png" id="6_0b5y6"]
 [ext_resource type="Texture2D" uid="uid://iyae4u758dgh" path="res://art/2d/backgrounds/lvl1/3-midback.png" id="7_60dop"]
@@ -31,6 +32,7 @@ size = Vector2(2000, 10)
 script = ExtResource("1_ligi3")
 game_config_scene = ExtResource("2_4qdjo")
 spider_scene = ExtResource("2_upuh7")
+bat_scene = ExtResource("4_kr6vh")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 
@@ -135,8 +137,14 @@ shape = SubResource("RectangleShape2D_lbytl")
 [node name="enemy_timer" type="Timer" parent="."]
 wait_time = 2.0
 
+[node name="bat_timer" type="Timer" parent="."]
+wait_time = 4.0
+
 [node name="enemy_walker_spawn" type="Marker2D" parent="."]
-position = Vector2(1850, 900)
+position = Vector2(1000, 900)
+
+[node name="enemy_flying_spawn" type="Marker2D" parent="."]
+position = Vector2(1850, 200)
 
 [node name="player_spawn" type="Marker2D" parent="."]
 position = Vector2(180, 850)
@@ -181,3 +189,4 @@ stream = ExtResource("17_hnwmu")
 max_polyphony = 64
 
 [connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]
+[connection signal="timeout" from="bat_timer" to="." method="_on_bat_timer_timeout"]

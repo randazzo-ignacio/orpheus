@@ -1,0 +1,122 @@
+[gd_scene load_steps=15 format=3 uid="uid://32iu3fq7aylj"]
+
+[ext_resource type="Texture2D" uid="uid://dy20ug3olnixd" path="res://art/2d/characters/bat/bat-1.svg" id="1_3olnc"]
+[ext_resource type="Script" path="res://scenes/characters/enemies/bat/bat.gd" id="1_iew4m"]
+[ext_resource type="Texture2D" uid="uid://x7w8cjo8jxcv" path="res://art/2d/characters/bat/bat-2.svg" id="2_plukd"]
+[ext_resource type="Texture2D" uid="uid://m8eb2i1qa31a" path="res://art/2d/characters/bat/bat-sleeping-1.svg" id="3_ng5qi"]
+[ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="4_yuncn"]
+[ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="5_08pjd"]
+[ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="6_tnq56"]
+[ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="7_evs7g"]
+[ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="8_4ny2q"]
+[ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="9_4ya1s"]
+[ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="10_0e8wi"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="12_g6534"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jm2sd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3olnc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_plukd")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ng5qi")
+}],
+"loop": true,
+"name": &"sleep",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3qd1x"]
+radius = 53.0
+height = 118.0
+
+[node name="Bat" type="RigidBody2D"]
+gravity_scale = 0.0
+script = ExtResource("1_iew4m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_jm2sd")
+animation = &"fly"
+frame = 1
+frame_progress = 0.537098
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-7, 1)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_3qd1x")
+
+[node name="easy_notes" type="Sprite2D" parent="."]
+visible = false
+
+[node name="G" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_yuncn")
+
+[node name="F" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_08pjd")
+
+[node name="D" type="Sprite2D" parent="easy_notes"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_tnq56")
+
+[node name="A" type="Sprite2D" parent="easy_notes"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_evs7g")
+
+[node name="hard_notes" type="Sprite2D" parent="."]
+
+[node name="A" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_evs7g")
+
+[node name="B" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_4ya1s")
+
+[node name="C" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_4ny2q")
+
+[node name="D" type="Sprite2D" parent="hard_notes"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_tnq56")
+
+[node name="E" type="Sprite2D" parent="hard_notes"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_0e8wi")
+
+[node name="F" type="Sprite2D" parent="hard_notes"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_08pjd")
+
+[node name="G" type="Sprite2D" parent="hard_notes"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_yuncn")
+
+[node name="Scales" parent="." instance=ExtResource("12_g6534")]
+
+[node name="DEBUG" type="RichTextLabel" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0

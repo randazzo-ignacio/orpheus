@@ -3,10 +3,14 @@ extends Node
 @export var game_config_scene :PackedScene
 @onready var game_config = game_config_scene.instantiate()
 @export var spider_scene :PackedScene
+@export var bat_scene :PackedScene
+@export var spawn_bats = false
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
+@onready var bat_timer = $bat_timer
 @onready var player = $Player
 @onready var enemy_walker_spawn = $enemy_walker_spawn
+@onready var enemy_flying_spawn = $enemy_flying_spawn
 @onready var player_spawn = $player_spawn
 @onready var player_end = $player_end
 @onready var aim_line = $aim_line
@@ -25,6 +29,7 @@ func game_start():
 	player.start(player_spawn.position)
 	player.start_moving()
 	enemy_timer.start()
+	bat_timer.start()
 	
 func game_over():
 	enemy_timer.stop()
@@ -97,10 +102,23 @@ func _process(_delta):
 
 func _on_enemy_timer_timeout():
 	if player.moving:
-		var spider = spider_scene.instantiate()
-		spider.position = enemy_walker_spawn.position
-		var velocity = Vector2(0.0, 0.0)
-		spider.linear_velocity = velocity
-		add_child(spider)
-		set_config_body(spider)
+		enemy_flying_spawn.position.x += enemy_distance
 		enemy_walker_spawn.position.x += enemy_distance
+		if spawn_bats:
+			var bat = bat_scene.instantiate()
+			bat.position = enemy_flying_spawn.position
+			var player_velocity = Vector2(player_speed, 0.0)
+			var bat_velocity = (player.position - bat.position).normalized() * player_speed
+			bat.linear_velocity = bat_velocity + player_velocity
+			add_child(bat)
+			set_config_body(bat)
+		else:
+			var spider = spider_scene.instantiate()
+			spider.position = enemy_walker_spawn.position
+			add_child(spider)
+			set_config_body(spider)
+
+
+func _on_bat_timer_timeout():
+	print("spawn_bats")
+	spawn_bats = true

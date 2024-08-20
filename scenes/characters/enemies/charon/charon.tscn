@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://bw2t6yy5n7tce"]
+
+[ext_resource type="Texture2D" uid="uid://i8jojuwds6kv" path="res://art/2d/characters/charon/charon-1.svg" id="1_qgcd1"]
+[ext_resource type="Texture2D" uid="uid://cbexi4vtroo7o" path="res://art/2d/characters/charon/charon-sleeping-1.svg" id="2_8qb35"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ikoih"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qgcd1")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8qb35")
+}],
+"loop": true,
+"name": &"sleep",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8klj3"]
+radius = 67.0
+height = 322.0
+
+[node name="Charon" type="RigidBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ikoih")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_8klj3")
