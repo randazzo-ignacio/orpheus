@@ -50,13 +50,11 @@ offset_right = 1600.0
 offset_bottom = 992.0
 
 [node name="debug_button" type="Button" parent="."]
-visible = false
-offset_left = 24.0
-offset_top = 1040.0
-offset_right = 71.0
-offset_bottom = 1064.0
+offset_top = 1056.0
+offset_right = 32.0
+offset_bottom = 1080.0
 theme_override_font_sizes/font_size = 10
-text = "DEBUG"
+text = "DBG"
 
 [connection signal="pressed" from="easy_button" to="." method="_on_easy_button_pressed"]
 [connection signal="pressed" from="hard_button" to="." method="_on_hard_button_pressed"]
