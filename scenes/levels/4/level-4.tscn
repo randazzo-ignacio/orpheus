@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3 uid="uid://cjxoa2lnfry1m"]
+[gd_scene load_steps=21 format=3 uid="uid://cjxoa2lnfry1m"]
 
 [ext_resource type="Texture2D" uid="uid://84ifkg6u0mpl" path="res://art/2d/backgrounds/lvl4/1-background.png" id="1_81542"]
 [ext_resource type="Script" path="res://scenes/levels/4/level_4.gd" id="1_t7m7o"]
@@ -16,6 +16,7 @@
 [ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="11_nva06"]
 [ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="12_1m3ju"]
 [ext_resource type="PackedScene" uid="uid://bw2t6yy5n7tce" path="res://scenes/characters/enemies/charon/charon.tscn" id="13_tnlt5"]
+[ext_resource type="PackedScene" uid="uid://cigwxiyvgtxpj" path="res://scenes/characters/enemies/hades/hades.tscn" id="17_lfkwv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3ds2s"]
 size = Vector2(10, 1100)
@@ -81,6 +82,8 @@ offset = Vector2(780, -310)
 
 [node name="wall_right" type="CharacterBody2D" parent="Player"]
 position = Vector2(1740, -310)
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_right"]
@@ -88,7 +91,8 @@ shape = SubResource("RectangleShape2D_3ds2s")
 
 [node name="wall_left" type="CharacterBody2D" parent="Player"]
 position = Vector2(-180, -310)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_left"]
@@ -96,7 +100,8 @@ shape = SubResource("RectangleShape2D_pfb0v")
 
 [node name="wall_top" type="CharacterBody2D" parent="Player"]
 position = Vector2(780, -850)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_top"]
@@ -104,7 +109,8 @@ shape = SubResource("RectangleShape2D_dr2t3")
 
 [node name="wall_bot" type="CharacterBody2D" parent="Player"]
 position = Vector2(780, 230)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_bot"]
@@ -160,3 +166,6 @@ max_polyphony = 64
 
 [node name="Charon" parent="." instance=ExtResource("13_tnlt5")]
 position = Vector2(18950, 775)
+
+[node name="Hades" parent="." instance=ExtResource("17_lfkwv")]
+position = Vector2(1500, 750)

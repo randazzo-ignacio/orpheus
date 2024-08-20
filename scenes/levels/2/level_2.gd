@@ -44,6 +44,7 @@ func win():
 
 func check_boss_location():
 	if (player.position.x >= player_end.position.x):
+		boss.start_firing()
 		if (player.moving): player.stop_moving()
 		return true
 	else: 

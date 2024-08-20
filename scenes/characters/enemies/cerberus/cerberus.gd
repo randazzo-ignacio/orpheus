@@ -6,7 +6,7 @@ extends RigidBody2D
 func _ready() -> void:
 	pass # Replace with function body.
 
-func start_firing():
+func start_biting():
 	if bite_timer.is_stopped(): bite_timer.start()
 
 func _process(_delta: float) -> void:

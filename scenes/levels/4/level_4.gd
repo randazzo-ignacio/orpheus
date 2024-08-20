@@ -7,6 +7,7 @@ extends Node
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
 @onready var player = $Player
+@onready var boss = $Hades
 @onready var enemy_walker_spawn = $enemy_walker_spawn
 @onready var player_spawn = $player_spawn
 @onready var player_end = $player_end
@@ -39,13 +40,6 @@ func set_config_body(body):
 	body.debug_mode = game_config.debug_mode
 	body.update_configs()
 
-func check_boss_location():
-	if (player.position.x >= player_end.position.x):
-		if (player.moving): player.stop_moving()
-		return true
-	else: 
-		return false
-
 func _ready():
 	set_configs()
 	aim_raycast.position = player.position
@@ -74,9 +68,9 @@ func update_raycast():
 	aim_line.add_point(aim_raycast.get_collision_point())
 
 func player_move(delta):
-	check_boss_location()
-	if player.moving:
-		player.position.x += player_speed * delta
+	player.position.x += player_speed * delta
+	boss.linear_velocity = Vector2(player_speed, 0)
+	boss.walk()
 
 func _physics_process(delta):
 	player_move(delta)

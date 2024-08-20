@@ -41,6 +41,7 @@ func set_config_body(body):
 
 func check_boss_location():
 	if (player.position.x >= player_end.position.x):
+		boss.start_biting()
 		if (player.moving): player.stop_moving()
 		return true
 	else: 

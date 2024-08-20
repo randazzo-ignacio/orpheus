@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cpmympdv7nru8"]
+
+[ext_resource type="Script" path="res://scenes/projectiles/hades/hades_projectile.gd" id="1_84rqk"]
+[ext_resource type="Texture2D" uid="uid://lmw5rmc6jw5g" path="res://art/2d/projectiles/projectile-hades.svg" id="2_rf467"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n35xh"]
+radius = 32.0
+height = 96.0
+
+[node name="Hades-projectile" type="Area2D"]
+script = ExtResource("1_84rqk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = 1.5708
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_rf467")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_n35xh")
