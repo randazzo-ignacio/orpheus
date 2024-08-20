@@ -24,5 +24,14 @@ offset_top = 888.0
 offset_right = 1600.0
 offset_bottom = 992.0
 
+[node name="debug_button" type="Button" parent="."]
+offset_left = 728.0
+offset_top = 608.0
+offset_right = 1232.0
+offset_bottom = 712.0
+theme_override_font_sizes/font_size = 50
+text = "DEBUG"
+
 [connection signal="pressed" from="easy_button" to="." method="_on_easy_button_pressed"]
 [connection signal="pressed" from="hard_button" to="." method="_on_hard_button_pressed"]
+[connection signal="pressed" from="debug_button" to="." method="_on_debug_button_pressed"]

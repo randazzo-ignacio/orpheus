@@ -2,8 +2,7 @@ extends Node
 
 @export var game_config_scene :PackedScene
 @onready var game_config = game_config_scene.instantiate()
-@export var spider_scene :PackedScene
-@export var spawn_bats = false
+@export var snake_scene :PackedScene
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
 @onready var player = $Player
@@ -26,7 +25,7 @@ func game_start():
 	player.start(player_spawn.position)
 	player.start_moving()
 	enemy_timer.start()
-	
+
 func game_over():
 	enemy_timer.stop()
 
@@ -99,7 +98,10 @@ func _process(_delta):
 func _on_enemy_timer_timeout():
 	if player.moving:
 		enemy_walker_spawn.position.x += enemy_distance
-		var spider = spider_scene.instantiate()
-		spider.position = enemy_walker_spawn.position
-		add_child(spider)
-		set_config_body(spider)
+		var snake = snake_scene.instantiate()
+		snake.position = enemy_walker_spawn.position
+		snake.player_position = player.position
+		snake.player_speed = player_speed
+		snake.linear_velocity = Vector2(player_speed, 0)
+		add_child(snake)
+		set_config_body(snake)

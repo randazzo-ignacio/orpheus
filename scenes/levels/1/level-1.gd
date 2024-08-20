@@ -36,6 +36,7 @@ func game_over():
 
 func set_configs():
 	set_config_body(player)
+	player_speed = 1200 if game_config.debug_mode else 400
 
 func set_config_body(body):
 	body.easy_mode = game_config.easy_mode

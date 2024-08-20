@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dla42huiaox4n" path="res://art/2d/backgrounds/lvl2/1-background.png" id="1_irlo1"]
 [ext_resource type="PackedScene" uid="uid://c0c8rrb3d466y" path="res://scenes/configs/game_config/game_config.tscn" id="2_3smb4"]
 [ext_resource type="Texture2D" uid="uid://cu7nddr5ynait" path="res://art/2d/backgrounds/lvl2/2-midback.png" id="2_3ydp1"]
-[ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="3_thtq2"]
+[ext_resource type="PackedScene" uid="uid://b72pig5qqsjtv" path="res://scenes/characters/enemies/snake/snake.tscn" id="3_xfl3w"]
 [ext_resource type="Texture2D" uid="uid://y41dvwomc588" path="res://art/2d/backgrounds/lvl2/3-backwater.png" id="6_j5ovf"]
 [ext_resource type="Texture2D" uid="uid://dlyqewfdl43wg" path="res://art/2d/backgrounds/lvl2/4-watertop.png" id="7_fmjh6"]
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="7_rukm1"]
@@ -31,7 +31,7 @@ size = Vector2(2000, 10)
 [node name="Level-2" type="Node"]
 script = ExtResource("1_8f8mg")
 game_config_scene = ExtResource("2_3smb4")
-spider_scene = ExtResource("3_thtq2")
+snake_scene = ExtResource("3_xfl3w")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 
@@ -138,7 +138,7 @@ shape = SubResource("RectangleShape2D_v3sh1")
 wait_time = 2.0
 
 [node name="enemy_walker_spawn" type="Marker2D" parent="."]
-position = Vector2(1000, 900)
+position = Vector2(1000, 1000)
 
 [node name="player_spawn" type="Marker2D" parent="."]
 position = Vector2(180, 850)
@@ -184,3 +184,5 @@ max_polyphony = 64
 
 [node name="Charon" parent="." instance=ExtResource("15_0g8tb")]
 position = Vector2(18950, 775)
+
+[connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]
