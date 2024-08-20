@@ -41,6 +41,8 @@ radius = 200.0
 height = 528.0
 
 [node name="Cerberus" type="RigidBody2D"]
+collision_layer = 9
+collision_mask = 9
 gravity_scale = 0.0
 script = ExtResource("1_fi6qd")
 

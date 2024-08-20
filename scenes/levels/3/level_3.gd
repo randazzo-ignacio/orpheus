@@ -29,6 +29,9 @@ func game_start():
 	
 func game_over():
 	enemy_timer.stop()
+	
+func win():
+	get_parent().load_level_cinematic(get_parent().level4, get_parent().boss)
 
 func set_configs():
 	set_config_body(player)
@@ -48,7 +51,7 @@ func check_boss_location():
 		return false
 
 func _ready():
-	game_config.debug_mode = true
+	game_config.debug_mode = false
 	set_configs()
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))

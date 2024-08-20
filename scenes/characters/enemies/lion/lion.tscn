@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://b6f2n30yewmgp"]
+[gd_scene load_steps=17 format=3 uid="uid://b6f2n30yewmgp"]
 
 [ext_resource type="Texture2D" uid="uid://ctxxtiffa1al5" path="res://art/2d/characters/flying/lion-1.svg" id="1_3om00"]
 [ext_resource type="Script" path="res://scenes/characters/enemies/lion/lion.gd" id="1_hrmsf"]
@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="11_rx1pp"]
 [ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="12_4xr74"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="13_eua0n"]
+[ext_resource type="Texture2D" uid="uid://c8cc83nh8vg8f" path="res://art/2d/sprites/hearts.svg" id="14_mokad"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5h3sg"]
 animations = [{
@@ -41,6 +42,8 @@ radius = 136.0
 height = 400.0
 
 [node name="Lion" type="RigidBody2D"]
+collision_layer = 9
+collision_mask = 9
 gravity_scale = 0.0
 script = ExtResource("1_hrmsf")
 projectile = ExtResource("2_vb7nh")
@@ -49,7 +52,7 @@ projectile = ExtResource("2_vb7nh")
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_5h3sg")
 animation = &"fly"
-frame_progress = 0.435417
+frame_progress = 0.0297248
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 rotation = 1.5708
@@ -119,5 +122,23 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("7_on6sn")
 
 [node name="Scales" parent="." instance=ExtResource("13_eua0n")]
+
+[node name="life" type="Sprite2D" parent="."]
+position = Vector2(0, 25)
+
+[node name="life1" type="Sprite2D" parent="life"]
+position = Vector2(-40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_mokad")
+
+[node name="life2" type="Sprite2D" parent="life"]
+position = Vector2(0, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_mokad")
+
+[node name="life3" type="Sprite2D" parent="life"]
+position = Vector2(40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_mokad")
 
 [connection signal="timeout" from="fire_timer" to="." method="_on_fire_timer_timeout"]

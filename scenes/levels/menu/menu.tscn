@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://cp6l10p1r1wfo"]
+[gd_scene load_steps=10 format=3 uid="uid://cp6l10p1r1wfo"]
 
 [ext_resource type="Texture2D" uid="uid://ca2dyle8iffpi" path="res://art/2d/backgrounds/titlescreen.jpg" id="1_gj5mj"]
 [ext_resource type="Script" path="res://scenes/levels/menu/menu.gd" id="1_v7xvh"]
@@ -6,6 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://c84c25ufk7i7a" path="res://scenes/levels/2/level-2.tscn" id="3_efa85"]
 [ext_resource type="PackedScene" uid="uid://bwynqeptc1cln" path="res://scenes/levels/3/level-3.tscn" id="4_5idyp"]
 [ext_resource type="PackedScene" uid="uid://cjxoa2lnfry1m" path="res://scenes/levels/4/level-4.tscn" id="5_6mu5o"]
+[ext_resource type="VideoStream" path="res://art/cinematics/boss-cinematic-withmusic.ogv" id="7_2jw61"]
+[ext_resource type="VideoStream" path="res://art/cinematics/intro-cinematic.ogv" id="7_preo4"]
+[ext_resource type="VideoStream" path="res://art/cinematics/ending-cinematic.ogv" id="8_ow17l"]
 
 [node name="Menu" type="Node"]
 script = ExtResource("1_v7xvh")
@@ -13,6 +16,21 @@ level1 = ExtResource("2_73jg5")
 level2 = ExtResource("3_efa85")
 level3 = ExtResource("4_5idyp")
 level4 = ExtResource("5_6mu5o")
+
+[node name="intro" type="VideoStreamPlayer" parent="."]
+offset_right = 1920.0
+offset_bottom = 1088.0
+stream = ExtResource("7_preo4")
+
+[node name="boss" type="VideoStreamPlayer" parent="."]
+offset_right = 1920.0
+offset_bottom = 1088.0
+stream = ExtResource("7_2jw61")
+
+[node name="ending" type="VideoStreamPlayer" parent="."]
+offset_right = 1920.0
+offset_bottom = 1088.0
+stream = ExtResource("8_ow17l")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(960, 540)

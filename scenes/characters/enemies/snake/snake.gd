@@ -67,3 +67,4 @@ func _on_land_timer_timeout() -> void:
 	land()
 	land_timer.stop()
 	linear_velocity = Vector2((player_position-position).normalized()) * player_speed
+	linear_velocity += Vector2(player_speed, 0)

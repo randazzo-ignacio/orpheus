@@ -51,7 +51,7 @@ func check_boss_location():
 		return false
 
 func _ready():
-	game_config.debug_mode = true
+	game_config.debug_mode = false
 	set_configs()
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))

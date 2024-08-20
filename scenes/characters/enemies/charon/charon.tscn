@@ -38,6 +38,8 @@ radius = 67.0
 height = 322.0
 
 [node name="Charon" type="RigidBody2D"]
+collision_layer = 9
+collision_mask = 9
 gravity_scale = 0.0
 script = ExtResource("1_y1qo7")
 projectile = ExtResource("2_0fd18")
@@ -51,108 +53,48 @@ shape = SubResource("CapsuleShape2D_8klj3")
 
 [node name="Scales" parent="." instance=ExtResource("3_cu7ov")]
 
-[node name="easy_notes_1" type="Sprite2D" parent="."]
-position = Vector2(0, -200)
-
-[node name="G" type="Sprite2D" parent="easy_notes_1"]
-position = Vector2(-51, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("4_juj62")
-
-[node name="F" type="Sprite2D" parent="easy_notes_1"]
-position = Vector2(-17, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("5_qeg3j")
-
-[node name="D" type="Sprite2D" parent="easy_notes_1"]
-position = Vector2(18, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("6_c46j7")
-
-[node name="A" type="Sprite2D" parent="easy_notes_1"]
-position = Vector2(54, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("7_g5wxd")
-
-[node name="hard_notes_1" type="Sprite2D" parent="."]
-position = Vector2(0, -200)
-
-[node name="A" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(-86, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("7_g5wxd")
-
-[node name="B" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(-52, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("8_6h1vn")
-
-[node name="C" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(-23, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("9_qa42g")
-
-[node name="D" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(11, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("6_c46j7")
-
-[node name="E" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(41, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("10_5rb7k")
-
-[node name="F" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(70, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("5_qeg3j")
-
-[node name="G" type="Sprite2D" parent="hard_notes_1"]
-position = Vector2(100, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("4_juj62")
-
 [node name="easy_notes_2" type="Sprite2D" parent="."]
 visible = false
 position = Vector2(0, -200)
 
-[node name="A" type="Sprite2D" parent="easy_notes_2"]
-position = Vector2(-51, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("7_g5wxd")
-
-[node name="D" type="Sprite2D" parent="easy_notes_2"]
-position = Vector2(-17, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("6_c46j7")
-
-[node name="F" type="Sprite2D" parent="easy_notes_2"]
-position = Vector2(18, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("5_qeg3j")
-
 [node name="G" type="Sprite2D" parent="easy_notes_2"]
-position = Vector2(54, -60)
+position = Vector2(-51, -60)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("4_juj62")
 
+[node name="F" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="D" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="A" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
 [node name="hard_notes_2" type="Sprite2D" parent="."]
+visible = false
 position = Vector2(0, -200)
 
-[node name="C" type="Sprite2D" parent="hard_notes_2"]
-position = Vector2(-86, -60)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("9_qa42g")
-
 [node name="A" type="Sprite2D" parent="hard_notes_2"]
-position = Vector2(-52, -60)
+position = Vector2(-86, -60)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("7_g5wxd")
 
 [node name="B" type="Sprite2D" parent="hard_notes_2"]
-position = Vector2(-23, -60)
+position = Vector2(-52, -60)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("8_6h1vn")
+
+[node name="C" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_qa42g")
 
 [node name="D" type="Sprite2D" parent="hard_notes_2"]
 position = Vector2(11, -60)
@@ -170,6 +112,69 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("5_qeg3j")
 
 [node name="G" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_juj62")
+
+[node name="easy_notes_1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(0, -200)
+
+[node name="A" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
+[node name="D" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="F" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="G" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_juj62")
+
+[node name="hard_notes_1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(0, -200)
+
+[node name="C" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_qa42g")
+
+[node name="A" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
+[node name="B" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_6h1vn")
+
+[node name="D" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="E" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_5rb7k")
+
+[node name="F" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="G" type="Sprite2D" parent="hard_notes_1"]
 position = Vector2(100, -60)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("4_juj62")

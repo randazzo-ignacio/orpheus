@@ -8,6 +8,8 @@ radius = 32.0
 height = 96.0
 
 [node name="Hades-projectile" type="Area2D"]
+collision_layer = 4
+collision_mask = 4
 script = ExtResource("1_84rqk")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]

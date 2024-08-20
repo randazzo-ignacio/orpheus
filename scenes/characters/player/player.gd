@@ -198,5 +198,6 @@ func _on_body_entered(body):
 	hit.emit()
 	#collision.set_deferred("disabled", true)
 
-func _on_area_entered(_area):
+func _on_area_entered(area):
+	area.queue_free()
 	get_hit()

@@ -7,8 +7,19 @@ extends Node
 @export var current_level = 0
 @onready var titlescreen = $Sprite2D
 @onready var buttons = [$easy_button, $hard_button, $debug_button]
+@onready var intro = $intro
+@onready var boss = $boss
+@onready var ending = $ending
 var debug_mode = false
 var easy_mode = false
+
+func load_cinematic(cinematic):
+	cinematic.play()
+
+func load_level_cinematic(level, cinematic):
+	load_cinematic(cinematic)
+	while cinematic.is_playing(): await get_tree().create_timer(0.1).timeout
+	load_level(level)
 
 func load_level(level):
 	if(typeof(current_level) == TYPE_OBJECT): current_level.queue_free()
@@ -23,21 +34,20 @@ func load_level(level):
 func _on_easy_button_pressed() -> void:
 	easy_mode = true
 	debug_mode = false
-	load_level(level1)
 	titlescreen.queue_free()
 	for i in buttons.size(): buttons[i].queue_free()
+	load_level_cinematic(level1, intro)
 
 func _on_hard_button_pressed() -> void:
 	easy_mode = false
 	debug_mode = false
-	load_level(level1)
 	titlescreen.queue_free()
 	for i in buttons.size(): buttons[i].queue_free()
-
+	load_level_cinematic(level1, intro)
 
 func _on_debug_button_pressed() -> void:
 	easy_mode = true
 	debug_mode = true
-	load_level(level1)
 	titlescreen.queue_free()
 	for i in buttons.size(): buttons[i].queue_free()
+	load_level(level1)

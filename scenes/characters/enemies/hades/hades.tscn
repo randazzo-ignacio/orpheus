@@ -41,6 +41,8 @@ radius = 272.0
 height = 544.0
 
 [node name="Hades" type="RigidBody2D"]
+collision_layer = 9
+collision_mask = 9
 gravity_scale = 0.0
 script = ExtResource("1_yig37")
 projectile = ExtResource("2_4kw0e")
