@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://scenes/levels/3/level_3.gd" id="1_1nh6d"]
 [ext_resource type="PackedScene" uid="uid://c0c8rrb3d466y" path="res://scenes/configs/game_config/game_config.tscn" id="2_6bgpb"]
-[ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="3_gn2y6"]
+[ext_resource type="PackedScene" uid="uid://cpm1i5sritl3d" path="res://scenes/characters/enemies/dog/dog.tscn" id="3_hfp5r"]
 [ext_resource type="Texture2D" uid="uid://da37q70p04wpa" path="res://art/2d/backgrounds/lvl3/1-background.png" id="4_b3vut"]
 [ext_resource type="Texture2D" uid="uid://bycuy5xvq5sxg" path="res://art/2d/backgrounds/lvl3/2-midback.png" id="5_dpnyv"]
 [ext_resource type="Texture2D" uid="uid://didpc4ha5sl2v" path="res://art/2d/backgrounds/lvl3/3-midback.png" id="6_ub07y"]
@@ -31,7 +31,7 @@ size = Vector2(2000, 10)
 [node name="Level-3" type="Node"]
 script = ExtResource("1_1nh6d")
 game_config_scene = ExtResource("2_6bgpb")
-spider_scene = ExtResource("3_gn2y6")
+dog_scene = ExtResource("3_hfp5r")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 
@@ -106,6 +106,8 @@ offset = Vector2(780, -310)
 
 [node name="wall_right" type="CharacterBody2D" parent="Player"]
 position = Vector2(1740, -310)
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_right"]
@@ -113,7 +115,8 @@ shape = SubResource("RectangleShape2D_lkbfy")
 
 [node name="wall_left" type="CharacterBody2D" parent="Player"]
 position = Vector2(-180, -310)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_left"]
@@ -121,7 +124,8 @@ shape = SubResource("RectangleShape2D_08n1q")
 
 [node name="wall_top" type="CharacterBody2D" parent="Player"]
 position = Vector2(780, -850)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_top"]
@@ -129,7 +133,8 @@ shape = SubResource("RectangleShape2D_csucd")
 
 [node name="wall_bot" type="CharacterBody2D" parent="Player"]
 position = Vector2(780, 230)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_bot"]
@@ -149,6 +154,7 @@ position = Vector2(18000, 850)
 
 [node name="aim_raycast" type="RayCast2D" parent="."]
 position = Vector2(128, 112)
+collision_mask = 3
 
 [node name="aim_line" type="Line2D" parent="."]
 

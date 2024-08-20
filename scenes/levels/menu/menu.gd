@@ -7,32 +7,37 @@ extends Node
 @export var current_level = 0
 @onready var titlescreen = $Sprite2D
 @onready var buttons = [$easy_button, $hard_button, $debug_button]
+var debug_mode = false
+var easy_mode = false
 
 func load_level(level):
 	if(typeof(current_level) == TYPE_OBJECT): current_level.queue_free()
 	var curr_level = level.instantiate()
 	add_child(curr_level)
+	curr_level.game_config.easy_mode = easy_mode
+	curr_level.game_config.debug_mode = debug_mode
+	curr_level.set_configs()
 	current_level = curr_level
 	
 
 func _on_easy_button_pressed() -> void:
+	easy_mode = true
+	debug_mode = false
 	load_level(level1)
-	current_level.game_config.easy_mode = true
 	titlescreen.queue_free()
 	for i in buttons.size(): buttons[i].queue_free()
 
 func _on_hard_button_pressed() -> void:
+	easy_mode = false
+	debug_mode = false
 	load_level(level1)
-	current_level.game_config.easy_mode = false
-	current_level.set_configs()
 	titlescreen.queue_free()
 	for i in buttons.size(): buttons[i].queue_free()
 
 
 func _on_debug_button_pressed() -> void:
+	easy_mode = true
+	debug_mode = true
 	load_level(level1)
-	current_level.game_config.easy_mode = true
-	current_level.game_config.debug_mode = true
-	current_level.set_configs()
 	titlescreen.queue_free()
 	for i in buttons.size(): buttons[i].queue_free()

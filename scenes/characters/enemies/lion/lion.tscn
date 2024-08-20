@@ -1,0 +1,123 @@
+[gd_scene load_steps=16 format=3 uid="uid://b6f2n30yewmgp"]
+
+[ext_resource type="Texture2D" uid="uid://ctxxtiffa1al5" path="res://art/2d/characters/flying/lion-1.svg" id="1_3om00"]
+[ext_resource type="Script" path="res://scenes/characters/enemies/lion/lion.gd" id="1_hrmsf"]
+[ext_resource type="PackedScene" uid="uid://bryqhlhny2cyd" path="res://scenes/projectiles/lion/lion-projectile.tscn" id="2_vb7nh"]
+[ext_resource type="Texture2D" uid="uid://byucitrqggv7y" path="res://art/2d/characters/flying/lion-2.svg" id="2_x6ffn"]
+[ext_resource type="Texture2D" uid="uid://cvs3rc3vjrsb0" path="res://art/2d/characters/flying/lion-sleeping-1.svg" id="3_31n01"]
+[ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="6_nr8y2"]
+[ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="7_on6sn"]
+[ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="8_wwpdj"]
+[ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="9_k6kpu"]
+[ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="10_ckmxs"]
+[ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="11_rx1pp"]
+[ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="12_4xr74"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="13_eua0n"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5h3sg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3om00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_x6ffn")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_31n01")
+}],
+"loop": true,
+"name": &"sleep",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vioq7"]
+radius = 136.0
+height = 400.0
+
+[node name="Lion" type="RigidBody2D"]
+gravity_scale = 0.0
+script = ExtResource("1_hrmsf")
+projectile = ExtResource("2_vb7nh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_5h3sg")
+animation = &"fly"
+frame_progress = 0.435417
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_vioq7")
+
+[node name="fire_timer" type="Timer" parent="."]
+
+[node name="easy_notes" type="Sprite2D" parent="."]
+position = Vector2(0, -100)
+
+[node name="G" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_nr8y2")
+
+[node name="A" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_on6sn")
+
+[node name="D" type="Sprite2D" parent="easy_notes"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_wwpdj")
+
+[node name="F" type="Sprite2D" parent="easy_notes"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_k6kpu")
+
+[node name="hard_notes" type="Sprite2D" parent="."]
+position = Vector2(0, -100)
+
+[node name="G" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_nr8y2")
+
+[node name="F" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_k6kpu")
+
+[node name="E" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_ckmxs")
+
+[node name="D" type="Sprite2D" parent="hard_notes"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_wwpdj")
+
+[node name="C" type="Sprite2D" parent="hard_notes"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_rx1pp")
+
+[node name="B" type="Sprite2D" parent="hard_notes"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_4xr74")
+
+[node name="A" type="Sprite2D" parent="hard_notes"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_on6sn")
+
+[node name="Scales" parent="." instance=ExtResource("13_eua0n")]
+
+[connection signal="timeout" from="fire_timer" to="." method="_on_fire_timer_timeout"]

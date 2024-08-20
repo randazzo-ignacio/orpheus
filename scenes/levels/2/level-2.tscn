@@ -17,7 +17,7 @@
 [ext_resource type="AudioStream" uid="uid://ca0xrejnqpte" path="res://art/music/lvl1-2/5-metales.mp3" id="12_bxg2l"]
 [ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="13_nt4eo"]
 [ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="14_rc7vl"]
-[ext_resource type="PackedScene" uid="uid://bw2t6yy5n7tce" path="res://scenes/characters/enemies/charon/charon.tscn" id="15_0g8tb"]
+[ext_resource type="PackedScene" uid="uid://b6f2n30yewmgp" path="res://scenes/characters/enemies/lion/lion.tscn" id="18_qq55x"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jd4gh"]
 size = Vector2(10, 1100)
@@ -105,6 +105,8 @@ offset = Vector2(780, -310)
 
 [node name="wall_right" type="CharacterBody2D" parent="Player"]
 position = Vector2(1740, -310)
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_right"]
@@ -112,7 +114,8 @@ shape = SubResource("RectangleShape2D_jd4gh")
 
 [node name="wall_left" type="CharacterBody2D" parent="Player"]
 position = Vector2(-180, -310)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_left"]
@@ -120,7 +123,8 @@ shape = SubResource("RectangleShape2D_u1lja")
 
 [node name="wall_top" type="CharacterBody2D" parent="Player"]
 position = Vector2(780, -850)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_top"]
@@ -128,7 +132,8 @@ shape = SubResource("RectangleShape2D_v3sh1")
 
 [node name="wall_bot" type="CharacterBody2D" parent="Player"]
 position = Vector2(780, 230)
-collision_mask = 0
+collision_layer = 2
+collision_mask = 2
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_bot"]
@@ -148,6 +153,7 @@ position = Vector2(18000, 850)
 
 [node name="aim_raycast" type="RayCast2D" parent="."]
 position = Vector2(128, 112)
+collision_mask = 3
 
 [node name="aim_line" type="Line2D" parent="."]
 
@@ -182,7 +188,7 @@ max_polyphony = 64
 stream = ExtResource("14_rc7vl")
 max_polyphony = 64
 
-[node name="Charon" parent="." instance=ExtResource("15_0g8tb")]
-position = Vector2(18950, 775)
+[node name="Lion" parent="." instance=ExtResource("18_qq55x")]
+position = Vector2(18950, 500)
 
 [connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]

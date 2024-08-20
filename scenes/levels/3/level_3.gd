@@ -2,8 +2,7 @@ extends Node
 
 @export var game_config_scene :PackedScene
 @onready var game_config = game_config_scene.instantiate()
-@export var spider_scene :PackedScene
-@export var spawn_bats = false
+@export var dog_scene :PackedScene
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
 @onready var player = $Player
@@ -32,6 +31,7 @@ func game_over():
 
 func set_configs():
 	set_config_body(player)
+	player_speed = 2400 if game_config.debug_mode else 400
 
 func set_config_body(body):
 	body.easy_mode = game_config.easy_mode
@@ -46,6 +46,7 @@ func check_boss_location():
 		return false
 
 func _ready():
+	game_config.debug_mode = false
 	set_configs()
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))
@@ -99,7 +100,7 @@ func _process(_delta):
 func _on_enemy_timer_timeout():
 	if player.moving:
 		enemy_walker_spawn.position.x += enemy_distance
-		var spider = spider_scene.instantiate()
-		spider.position = enemy_walker_spawn.position
-		add_child(spider)
-		set_config_body(spider)
+		var dog = dog_scene.instantiate()
+		dog.position = enemy_walker_spawn.position
+		add_child(dog)
+		set_config_body(dog)

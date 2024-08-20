@@ -6,6 +6,7 @@ extends Node
 @export var projectile_rotation = -PI/4
 @onready var enemy_timer = $enemy_timer
 @onready var player = $Player
+@onready var boss = $Lion
 @onready var enemy_walker_spawn = $enemy_walker_spawn
 @onready var player_spawn = $player_spawn
 @onready var player_end = $player_end
@@ -31,11 +32,15 @@ func game_over():
 
 func set_configs():
 	set_config_body(player)
+	player_speed = 2400 if game_config.debug_mode else 400
 
 func set_config_body(body):
 	body.easy_mode = game_config.easy_mode
 	body.debug_mode = game_config.debug_mode
 	body.update_configs()
+
+func win():
+	get_parent().load_level(get_parent().level3)
 
 func check_boss_location():
 	if (player.position.x >= player_end.position.x):
@@ -45,6 +50,7 @@ func check_boss_location():
 		return false
 
 func _ready():
+	game_config.debug_mode = true
 	set_configs()
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))
