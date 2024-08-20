@@ -2,6 +2,7 @@ extends Area2D
 
 @export var easy_mode = true
 @export var debug_mode = false
+@export var level_three_music = false
 @export var life_count = 3
 @export var spawn_location = Vector2.ZERO
 @export var orpheus_projectile :PackedScene
@@ -52,7 +53,10 @@ var shield_ready = false
 
 func update_music():
 	for index in music_loops.size():
-		music_loops[index].volume_db = (10) if (max_combo>=index) else (-100)
+		if level_three_music:
+			music_loops[index].volume_db = (0) if (max_combo>=index) else (-100)
+		else:
+			music_loops[index].volume_db = (8) if (max_combo>=index) else (-100)
 
 func start(pos):
 	position = pos

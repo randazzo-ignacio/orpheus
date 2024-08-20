@@ -19,6 +19,7 @@ extends Node
 
 func game_start():
 	enemy_walker_spawn.position.x += enemy_distance
+	player.level_three_music = true
 	for index in music_loops.size(): 
 		music_loops[index].volume_db = -100
 		music_loops[index].play()

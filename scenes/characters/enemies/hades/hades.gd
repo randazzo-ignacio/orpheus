@@ -5,7 +5,7 @@ extends RigidBody2D
 @onready var fire_timer = $fire_timer
 @onready var animation = $AnimatedSprite2D
 var current_combo = ""
-@onready var easy_notes = [$easy_notes1, $easy_notes2, $easy_notes4, $easy_notes4]
+@onready var easy_notes = [$easy_notes1, $easy_notes2, $easy_notes3, $easy_notes4]
 @onready var hard_notes = [$hard_notes1, $hard_notes2, $hard_notes3, $hard_notes4]
 @onready var life1 = $life/life1
 @onready var life2 = $life/life2
