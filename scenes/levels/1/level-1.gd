@@ -8,10 +8,11 @@ extends Node
 @onready var player = $Player
 @onready var enemy_walker_spawn = $enemy_walker_spawn
 @onready var player_spawn = $player_spawn
+@onready var player_end = $player_end
 @onready var aim_line = $aim_line
 @onready var aim_raycast = $aim_raycast
 @onready var screen_size = get_viewport().get_visible_rect().end
-@onready var player_speed = 400
+@onready var player_speed = 1200 if game_config.debug_mode else 400
 @onready var enemy_distance = player_speed * (enemy_timer.wait_time)
 @onready var music_loops = [$music/one, $music/two, $music/three, $music/four, $music/five, $music/six, $music/seven]
 
@@ -35,6 +36,13 @@ func set_config_body(body):
 	body.easy_mode = game_config.easy_mode
 	body.debug_mode = game_config.debug_mode
 	body.update_configs()
+
+func check_boss_location():
+	if (player.position.x >= player_end.position.x):
+		if (player.moving): player.stop_moving()
+		return true
+	else: 
+		return false
 
 func _ready():
 	set_configs()
@@ -64,7 +72,9 @@ func update_raycast():
 	aim_line.add_point(aim_raycast.get_collision_point())
 
 func player_move(delta):
-	player.position.x += player_speed * delta
+	check_boss_location()
+	if player.moving:
+		player.position.x += player_speed * delta
 
 func _physics_process(delta):
 	player_move(delta)
@@ -86,10 +96,11 @@ func _process(_delta):
 	shoot_projectile(get_raycast_angle())
 
 func _on_enemy_timer_timeout():
-	var spider = spider_scene.instantiate()
-	spider.position = enemy_walker_spawn.position
-	var velocity = Vector2(0.0, 0.0)
-	spider.linear_velocity = velocity
-	add_child(spider)
-	set_config_body(spider)
-	enemy_walker_spawn.position.x += enemy_distance
+	if player.moving:
+		var spider = spider_scene.instantiate()
+		spider.position = enemy_walker_spawn.position
+		var velocity = Vector2(0.0, 0.0)
+		spider.linear_velocity = velocity
+		add_child(spider)
+		set_config_body(spider)
+		enemy_walker_spawn.position.x += enemy_distance

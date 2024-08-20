@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=3 uid="uid://uooh6q48m2ft"]
+[gd_scene load_steps=40 format=3 uid="uid://uooh6q48m2ft"]
 
 [ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
 [ext_resource type="PackedScene" uid="uid://c0p3isg4x71cp" path="res://scenes/projectiles/orpheus/orpheus-projectile.tscn" id="2_e6my6"]
@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c8cc83nh8vg8f" path="res://art/2d/sprites/hearts.svg" id="3_tjhqw"]
 [ext_resource type="Texture2D" uid="uid://8jesyklq7fsx" path="res://art/2d/sprites/orpheus-shield.svg" id="3_w4j45"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="4_modn4"]
+[ext_resource type="Texture2D" uid="uid://cm587xdcic8og" path="res://art/2d/characters/orpheus/orpheus-3.svg" id="5_xfypn"]
 [ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="8_nxdwk"]
 [ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="9_lgbfd"]
 [ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="10_fy1uj"]
@@ -38,6 +39,22 @@
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_p732i")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_xfypn")
+}],
+"loop": true,
+"name": &"shoot",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_p732i")
@@ -109,8 +126,7 @@ texture = ExtResource("3_tjhqw")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.22, 0.22)
 sprite_frames = SubResource("SpriteFrames_ruxcw")
-animation = &"walk"
-frame_progress = 0.632622
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(2.5, 2.5)
@@ -525,41 +541,42 @@ max_polyphony = 64
 
 [node name="A" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("18_bnsgy")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="B" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("19_bcsuk")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="C" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("20_ke3cf")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="D" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("21_g4n0d")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="E" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("22_1h3wn")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="F" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("23_7ng6p")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="G" type="AudioStreamPlayer" parent="music_notes"]
 stream = ExtResource("24_4ydj2")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="miss_sound" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("25_wyonc")
+volume_db = 6.0
 max_polyphony = 64
 
 [node name="music_scales" type="AudioStreamPlayer" parent="."]
@@ -567,52 +584,52 @@ max_polyphony = 64
 
 [node name="ABCDEFG" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("26_x57w4")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="ACEFDBG" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("27_ug88l")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="ADFG" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("26_63jv2")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="ADFGCBE" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("29_fr5pf")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="AGDF" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("30_bfi23")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="CABDEFG" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("31_bu8tf")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="FADG" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("32_b43du")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="GADF" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("33_w05vs")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="GFDA" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("34_kdfru")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [node name="GFEDCBA" type="AudioStreamPlayer" parent="music_scales"]
 stream = ExtResource("35_58wvx")
-volume_db = 20.0
+volume_db = 10.0
 max_polyphony = 64
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

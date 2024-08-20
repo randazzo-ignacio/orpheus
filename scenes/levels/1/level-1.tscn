@@ -141,6 +141,9 @@ position = Vector2(1850, 900)
 [node name="player_spawn" type="Marker2D" parent="."]
 position = Vector2(180, 850)
 
+[node name="player_end" type="Marker2D" parent="."]
+position = Vector2(18000, 850)
+
 [node name="aim_raycast" type="RayCast2D" parent="."]
 position = Vector2(128, 112)
 
