@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://didbf7ik11kx0"]
+[gd_scene load_steps=21 format=3 uid="uid://didbf7ik11kx0"]
 
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="1_l2o0w"]
 [ext_resource type="Script" path="res://scenes/levels/1/level-1.gd" id="1_ligi3"]
@@ -10,6 +10,13 @@
 [ext_resource type="Texture2D" uid="uid://c75grbjp8gsy1" path="res://art/2d/backgrounds/lvl1/4-floor.png" id="8_2y4ad"]
 [ext_resource type="Texture2D" uid="uid://bbt2xuw41gmlj" path="res://art/2d/backgrounds/lvl1/5-front.png" id="9_cib6p"]
 [ext_resource type="Texture2D" uid="uid://xbhco0et74ij" path="res://art/2d/backgrounds/lvl1/6-water.png" id="10_iqbc8"]
+[ext_resource type="AudioStream" uid="uid://rifti4nkyhgc" path="res://art/music/lvl1-2/1-arpa.mp3" id="11_w4mkr"]
+[ext_resource type="AudioStream" uid="uid://br8e36d17gwlt" path="res://art/music/lvl1-2/2-pizzicado.mp3" id="12_7l5wi"]
+[ext_resource type="AudioStream" uid="uid://dpy5vf50jeinu" path="res://art/music/lvl1-2/3-coro.mp3" id="13_inciw"]
+[ext_resource type="AudioStream" uid="uid://bpau554gbw4jx" path="res://art/music/lvl1-2/4-frotadas.mp3" id="14_eqybu"]
+[ext_resource type="AudioStream" uid="uid://ca0xrejnqpte" path="res://art/music/lvl1-2/5-metales.mp3" id="15_i205j"]
+[ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="16_74c44"]
+[ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="17_hnwmu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_88kuj"]
 size = Vector2(10, 1100)
@@ -138,5 +145,36 @@ position = Vector2(180, 850)
 position = Vector2(128, 112)
 
 [node name="aim_line" type="Line2D" parent="."]
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+max_polyphony = 64
+
+[node name="one" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("11_w4mkr")
+max_polyphony = 64
+
+[node name="two" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("12_7l5wi")
+max_polyphony = 64
+
+[node name="three" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("13_inciw")
+max_polyphony = 64
+
+[node name="four" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("14_eqybu")
+max_polyphony = 64
+
+[node name="five" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("15_i205j")
+max_polyphony = 64
+
+[node name="six" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("16_74c44")
+max_polyphony = 64
+
+[node name="seven" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("17_hnwmu")
+max_polyphony = 64
 
 [connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]

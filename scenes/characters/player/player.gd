@@ -5,6 +5,7 @@ extends Area2D
 @export var life_count = 3
 @export var spawn_location = Vector2.ZERO
 @export var orpheus_projectile :PackedScene
+@export var max_combo = 0
 @onready var debug = $DEBUG
 @onready var animation = $AnimatedSprite2D
 @onready var collision = $CollisionShape2D
@@ -16,6 +17,16 @@ extends Area2D
 @onready var easy_shield = $shield_combos/easy_notes
 @onready var hard_shield = $shield_combos/hard_notes
 @onready var lyre = $current_combo/Lyre
+@onready var music_notes = $music_notes
+@onready var miss_sound = $miss_sound
+@onready var music_scales = $music_scales
+@onready var music_loops = [get_parent().get_node("music/one"),
+							get_parent().get_node("music/two"),
+							get_parent().get_node("music/three"),
+							get_parent().get_node("music/four"),
+							get_parent().get_node("music/five"),
+							get_parent().get_node("music/six"),
+							get_parent().get_node("music/seven")]
 @onready var current_combo_lyre = 	[$current_combo/Lyre/A,
 									 $current_combo/Lyre/B,
 									 $current_combo/Lyre/C,
@@ -43,6 +54,10 @@ func start(pos):
 	show()
 	collision.disabled = false
 
+func update_music():
+	for index in music_loops.size():
+		music_loops[index].volume_db = (0) if (max_combo>=index) else (-100)
+
 func start_moving():
 	animation.play("walk")
 
@@ -54,6 +69,11 @@ func update_configs():
 func _ready():
 	update_configs()
 	update_current_combo()
+	update_music()
+
+func play_scale(my_scale):
+	await get_tree().create_timer(0.5).timeout
+	music_scales.get_node(my_scale).play()
 
 func check_scale(note):
 	var mode_scales = scales_container.easy_scales if (easy_mode) else scales_container.hard_scales
@@ -61,6 +81,8 @@ func check_scale(note):
 		if (scales.left(current_scale.length()+1) == (current_scale+note)):
 			current_scale += note
 			if(current_scale.length() == scales.length()):
+				max_combo += 1
+				play_scale(current_scale)
 				if(mode_scales.find(scales)==0):
 					shield_ready = true
 					current_scale = ""
@@ -97,16 +119,19 @@ func shot_fired():
 func add_to_scale(note):
 	var correct_note = check_scale(note)
 	if correct_note:
-		good_note()
+		good_note(note)
 	elif (!shot_ready):
 		wrong_note()
 
-func good_note():
+func good_note(note):
+	music_notes.get_node(note).play()
 	if shot_ready: lyre.play("charged")
 	else: lyre.play("idle")
 	update_current_combo()
 
 func wrong_note():
+	miss_sound.play()
+	max_combo = 0
 	current_scale = ""
 	update_current_combo()
 	lyre.play("miss")
@@ -122,7 +147,8 @@ func update_shield():
 func _process(_delta):
 	update_hearts()
 	update_shield()
-	debug.text = current_scale
+	update_music()
+	debug.text = "max_combo: "+str(max_combo)
 	if easy_mode:
 		if   Input.is_action_just_pressed("easy_note1"): add_to_scale("A")
 		elif Input.is_action_just_pressed("easy_note2"): add_to_scale("D")
@@ -144,6 +170,7 @@ func get_hit():
 	if(shield_ready):
 		shield_ready = false
 	else:
+		max_combo = 0
 		if(life_count == 1):
 			die()
 		else:

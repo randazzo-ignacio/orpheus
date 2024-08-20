@@ -13,9 +13,14 @@ extends Node
 @onready var screen_size = get_viewport().get_visible_rect().end
 @onready var player_speed = 400
 @onready var enemy_distance = player_speed * (enemy_timer.wait_time)
+@onready var music_loops = [$music/one, $music/two, $music/three, $music/four, $music/five, $music/six, $music/seven]
 
 func game_start():
 	enemy_walker_spawn.position.x += enemy_distance
+	for index in music_loops.size(): 
+		music_loops[index].volume_db = -100
+		music_loops[index].play()
+	music_loops[0].volume_db = 0
 	player.start(player_spawn.position)
 	player.start_moving()
 	enemy_timer.start()
