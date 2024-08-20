@@ -23,8 +23,16 @@ func game_start():
 func game_over():
 	enemy_timer.stop()
 
+func set_configs():
+	set_config_body(player)
+
+func set_config_body(body):
+	body.easy_mode = game_config.easy_mode
+	body.debug_mode = game_config.debug_mode
+	body.update_configs()
+
 func _ready():
-	game_config.easy_mode = false
+	set_configs()
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))
 	aim_line.width = 5.0
@@ -58,15 +66,14 @@ func _physics_process(delta):
 
 func shoot_projectile(angle):
 	if player.shot_ready and Input.is_action_just_pressed("fire"):
-		player.shot_ready = false
 		var proj = player.orpheus_projectile.instantiate()
 		proj.proj_scale = player.current_scale
-		player.current_scale = ""
 		var mouse_target = get_viewport().get_mouse_position() + (player.position - player_spawn.position)
 		proj.destination = get_screen_edge(mouse_target, player.position, 10)
 		add_child(proj)
 		proj.rotation = angle
 		proj.position = player.position
+		player.shot_fired()
 
 func _process(_delta):
 	update_raycast()
@@ -74,9 +81,9 @@ func _process(_delta):
 
 func _on_enemy_timer_timeout():
 	var spider = spider_scene.instantiate()
-	spider.easy_mode = game_config.easy_mode
 	spider.position = enemy_walker_spawn.position
 	var velocity = Vector2(0.0, 0.0)
 	spider.linear_velocity = velocity
 	add_child(spider)
+	set_config_body(spider)
 	enemy_walker_spawn.position.x += enemy_distance

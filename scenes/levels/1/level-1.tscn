@@ -129,7 +129,7 @@ shape = SubResource("RectangleShape2D_lbytl")
 wait_time = 2.0
 
 [node name="enemy_walker_spawn" type="Marker2D" parent="."]
-position = Vector2(1850, 850)
+position = Vector2(1850, 900)
 
 [node name="player_spawn" type="Marker2D" parent="."]
 position = Vector2(180, 850)

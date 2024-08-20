@@ -1,10 +1,22 @@
-[gd_scene load_steps=8 format=3 uid="uid://uooh6q48m2ft"]
+[gd_scene load_steps=21 format=3 uid="uid://uooh6q48m2ft"]
 
 [ext_resource type="Script" path="res://scenes/characters/player/player.gd" id="1_rl372"]
 [ext_resource type="PackedScene" uid="uid://c0p3isg4x71cp" path="res://scenes/projectiles/orpheus/orpheus-projectile.tscn" id="2_e6my6"]
 [ext_resource type="Texture2D" uid="uid://b74gij3428yvo" path="res://art/2d/characters/orpheus/orpheus-1.svg" id="2_p732i"]
 [ext_resource type="Texture2D" uid="uid://byhqfg4swpgjt" path="res://art/2d/characters/orpheus/orpheus-2.svg" id="3_j41jf"]
+[ext_resource type="Texture2D" uid="uid://c8cc83nh8vg8f" path="res://art/2d/sprites/hearts.svg" id="3_tjhqw"]
+[ext_resource type="Texture2D" uid="uid://8jesyklq7fsx" path="res://art/2d/sprites/orpheus-shield.svg" id="3_w4j45"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="4_modn4"]
+[ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="8_nxdwk"]
+[ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="9_lgbfd"]
+[ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="10_fy1uj"]
+[ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="11_j5vwm"]
+[ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="12_u7i6t"]
+[ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="13_20226"]
+[ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="14_clkq8"]
+[ext_resource type="Texture2D" uid="uid://bcevxgwejuugv" path="res://art/2d/sprites/lyre/lyre-base.svg" id="15_e1t71"]
+[ext_resource type="Texture2D" uid="uid://34wyruqaixm2" path="res://art/2d/sprites/lyre/lyre-charged.svg" id="15_uxceb"]
+[ext_resource type="Texture2D" uid="uid://dmv3cf26kurp1" path="res://art/2d/sprites/lyre/lyre-miss.svg" id="17_ouyrx"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ruxcw"]
 animations = [{
@@ -24,10 +36,57 @@ animations = [{
 radius = 36.5
 height = 177.0
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_ddbgi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_uxceb")
+}],
+"loop": true,
+"name": &"charged",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_e1t71")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_ouyrx")
+}],
+"loop": true,
+"name": &"miss",
+"speed": 5.0
+}]
+
 [node name="Player" type="Area2D"]
 script = ExtResource("1_rl372")
 orpheus_projectile = ExtResource("2_e6my6")
-metadata/_edit_group_ = true
+
+[node name="shield" type="Sprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_w4j45")
+
+[node name="life" type="Sprite2D" parent="."]
+
+[node name="life1" type="Sprite2D" parent="life"]
+position = Vector2(-40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("3_tjhqw")
+
+[node name="life2" type="Sprite2D" parent="life"]
+position = Vector2(0, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("3_tjhqw")
+
+[node name="life3" type="Sprite2D" parent="life"]
+position = Vector2(40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("3_tjhqw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.22, 0.22)
@@ -40,11 +99,410 @@ position = Vector2(2.5, 2.5)
 shape = SubResource("CapsuleShape2D_mv202")
 
 [node name="DEBUG" type="RichTextLabel" parent="."]
-offset_left = -159.0
-offset_top = -158.0
-offset_right = 160.0
-offset_bottom = -92.0
+offset_left = -149.0
+offset_top = -230.0
+offset_right = 170.0
+offset_bottom = -164.0
 
 [node name="Scales" parent="." instance=ExtResource("4_modn4")]
+
+[node name="shield_combos" type="Sprite2D" parent="."]
+position = Vector2(0, -900)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="shield_combos"]
+offset_left = -123.0
+offset_top = 122.0
+offset_right = 142.0
+offset_bottom = 161.0
+theme_override_font_sizes/normal_font_size = 30
+text = "Shield Combo"
+
+[node name="easy_notes" type="Sprite2D" parent="shield_combos"]
+visible = false
+
+[node name="A" type="Sprite2D" parent="shield_combos/easy_notes"]
+position = Vector2(-46, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="G" type="Sprite2D" parent="shield_combos/easy_notes"]
+position = Vector2(-12, 180)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="D" type="Sprite2D" parent="shield_combos/easy_notes"]
+position = Vector2(23, 180)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="F" type="Sprite2D" parent="shield_combos/easy_notes"]
+position = Vector2(59, 180)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="hard_notes" type="Sprite2D" parent="shield_combos"]
+
+[node name="A" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(-86, 184)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(-52, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(-23, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(11, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(41, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(70, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="shield_combos/hard_notes"]
+position = Vector2(100, 182)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="current_combo" type="Sprite2D" parent="."]
+position = Vector2(500, -900)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="current_combo"]
+offset_left = -91.0
+offset_top = 126.0
+offset_right = 242.0
+offset_bottom = 165.0
+theme_override_font_sizes/normal_font_size = 30
+text = "Current Combo"
+
+[node name="Lyre" type="AnimatedSprite2D" parent="current_combo"]
+position = Vector2(-89, 190)
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_ddbgi")
+animation = &"idle"
+
+[node name="A" type="Line2D" parent="current_combo/Lyre"]
+points = PackedVector2Array(-95, -75, -95, 95)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="B" type="Line2D" parent="current_combo/Lyre"]
+position = Vector2(25, 0)
+points = PackedVector2Array(-95, -75, -95, 95)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="C" type="Line2D" parent="current_combo/Lyre"]
+position = Vector2(50, 0)
+scale = Vector2(1, 1)
+points = PackedVector2Array(-95, -75, -95, 95)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="D" type="Line2D" parent="current_combo/Lyre"]
+position = Vector2(75, -5)
+scale = Vector2(1, 1)
+points = PackedVector2Array(-95, -70, -95, 85)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="E" type="Line2D" parent="current_combo/Lyre"]
+position = Vector2(95, 0)
+scale = Vector2(1, 1)
+points = PackedVector2Array(-95, -75, -95, 65)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="F" type="Line2D" parent="current_combo/Lyre"]
+position = Vector2(120, 0)
+points = PackedVector2Array(-95, -75, -95, 19.149, -95, 50)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="G" type="Line2D" parent="current_combo/Lyre"]
+position = Vector2(145, 0)
+points = PackedVector2Array(-95, -75, -95, 19.149, -95, 35)
+width = 20.0
+default_color = Color(0.852662, 0, 0.133336, 0.760784)
+
+[node name="notes" type="Sprite2D" parent="current_combo"]
+
+[node name="one" type="Sprite2D" parent="current_combo/notes"]
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/one"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="two" type="Sprite2D" parent="current_combo/notes"]
+position = Vector2(40, 0)
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/two"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="three" type="Sprite2D" parent="current_combo/notes"]
+position = Vector2(80, 0)
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/three"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="four" type="Sprite2D" parent="current_combo/notes"]
+position = Vector2(120, 0)
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/four"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="five" type="Sprite2D" parent="current_combo/notes"]
+position = Vector2(160, 0)
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/five"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="six" type="Sprite2D" parent="current_combo/notes"]
+position = Vector2(200, 0)
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/six"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
+
+[node name="seven" type="Sprite2D" parent="current_combo/notes"]
+position = Vector2(240, 0)
+
+[node name="A" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 193.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_nxdwk")
+
+[node name="C" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_u7i6t")
+
+[node name="E" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_clkq8")
+
+[node name="F" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_j5vwm")
+
+[node name="D" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_fy1uj")
+
+[node name="B" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_20226")
+
+[node name="G" type="Sprite2D" parent="current_combo/notes/seven"]
+position = Vector2(-21, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_lgbfd")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
