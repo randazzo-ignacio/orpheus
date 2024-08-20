@@ -1,0 +1,129 @@
+[gd_scene load_steps=16 format=3 uid="uid://bxmqrbpt23qaq"]
+
+[ext_resource type="Script" path="res://scenes/characters/enemies/cerberus/cerberus.gd" id="1_fi6qd"]
+[ext_resource type="Texture2D" uid="uid://b8sbkuko6m7au" path="res://art/2d/characters/cerberus/cerberus-sleeping.svg" id="1_o0oky"]
+[ext_resource type="Texture2D" uid="uid://dccabcqhvs4m0" path="res://art/2d/characters/cerberus/cerberus-1.svg" id="2_bxeat"]
+[ext_resource type="Texture2D" uid="uid://2xacxg8uvhac" path="res://art/2d/characters/cerberus/cerberus-2.svg" id="3_ian70"]
+[ext_resource type="Texture2D" uid="uid://bheynrwj32prd" path="res://art/2d/characters/cerberus/cerberus-bite.svg" id="4_yv0gf"]
+[ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="5_618sf"]
+[ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="6_eb6ny"]
+[ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="7_liadp"]
+[ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="8_6sh47"]
+[ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="9_n6rf8"]
+[ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="10_nmwhj"]
+[ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="11_tpeuj"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="12_0vvct"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_snwux"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o0oky")
+}],
+"loop": true,
+"name": &"sleep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bxeat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ian70")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ksjnj"]
+radius = 200.0
+height = 528.0
+
+[node name="Cerberus" type="RigidBody2D"]
+gravity_scale = 0.0
+script = ExtResource("1_fi6qd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.4, 0.4)
+sprite_frames = SubResource("SpriteFrames_snwux")
+animation = &"sleep"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_ksjnj")
+
+[node name="bite_sprite" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-368, -8)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_yv0gf")
+flip_h = true
+
+[node name="bite_timer" type="Timer" parent="."]
+
+[node name="easy_notes" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(0, -150)
+
+[node name="F" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_618sf")
+
+[node name="A" type="Sprite2D" parent="easy_notes"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_eb6ny")
+
+[node name="D" type="Sprite2D" parent="easy_notes"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_liadp")
+
+[node name="G" type="Sprite2D" parent="easy_notes"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_6sh47")
+
+[node name="hard_notes" type="Sprite2D" parent="."]
+position = Vector2(0, -150)
+
+[node name="A" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_eb6ny")
+
+[node name="D" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_liadp")
+
+[node name="F" type="Sprite2D" parent="hard_notes"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_618sf")
+
+[node name="G" type="Sprite2D" parent="hard_notes"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_6sh47")
+
+[node name="C" type="Sprite2D" parent="hard_notes"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_n6rf8")
+
+[node name="B" type="Sprite2D" parent="hard_notes"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_nmwhj")
+
+[node name="E" type="Sprite2D" parent="hard_notes"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_tpeuj")
+
+[node name="Scales" parent="." instance=ExtResource("12_0vvct")]
+
+[connection signal="timeout" from="bite_timer" to="." method="_on_bite_timer_timeout"]

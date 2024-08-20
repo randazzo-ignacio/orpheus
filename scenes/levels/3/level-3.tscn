@@ -17,7 +17,7 @@
 [ext_resource type="AudioStream" uid="uid://ca0xrejnqpte" path="res://art/music/lvl1-2/5-metales.mp3" id="13_ca3kw"]
 [ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="14_uj6u0"]
 [ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="15_8gjt1"]
-[ext_resource type="PackedScene" uid="uid://bw2t6yy5n7tce" path="res://scenes/characters/enemies/charon/charon.tscn" id="16_wvoh5"]
+[ext_resource type="PackedScene" uid="uid://bxmqrbpt23qaq" path="res://scenes/characters/enemies/cerberus/cerberus.tscn" id="19_dqsc6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lkbfy"]
 size = Vector2(10, 1100)
@@ -150,7 +150,7 @@ position = Vector2(1000, 900)
 position = Vector2(180, 850)
 
 [node name="player_end" type="Marker2D" parent="."]
-position = Vector2(18000, 850)
+position = Vector2(20000, 850)
 
 [node name="aim_raycast" type="RayCast2D" parent="."]
 position = Vector2(128, 112)
@@ -189,7 +189,7 @@ max_polyphony = 64
 stream = ExtResource("15_8gjt1")
 max_polyphony = 64
 
-[node name="Charon" parent="." instance=ExtResource("16_wvoh5")]
-position = Vector2(18950, 775)
+[node name="Cerberus" parent="." instance=ExtResource("19_dqsc6")]
+position = Vector2(21000, 800)
 
 [connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]

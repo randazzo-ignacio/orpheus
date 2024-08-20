@@ -9,6 +9,7 @@ extends Node
 @onready var enemy_walker_spawn = $enemy_walker_spawn
 @onready var player_spawn = $player_spawn
 @onready var player_end = $player_end
+@onready var boss = $Cerberus
 @onready var aim_line = $aim_line
 @onready var aim_raycast = $aim_raycast
 @onready var screen_size = get_viewport().get_visible_rect().end
@@ -46,7 +47,7 @@ func check_boss_location():
 		return false
 
 func _ready():
-	game_config.debug_mode = false
+	game_config.debug_mode = true
 	set_configs()
 	aim_raycast.position = player.position
 	aim_line.set_default_color(Color(255.0,255.0,0.0, 0.15))
