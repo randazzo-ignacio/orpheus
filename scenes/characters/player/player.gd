@@ -131,7 +131,7 @@ func good_note(note):
 
 func wrong_note():
 	miss_sound.play()
-	max_combo = 0
+	if (max_combo > 0): max_combo -= 1
 	current_scale = ""
 	update_current_combo()
 	lyre.play("miss")
@@ -170,7 +170,7 @@ func get_hit():
 	if(shield_ready):
 		shield_ready = false
 	else:
-		max_combo = 0
+		if(max_combo > 0): max_combo -= 1
 		if(life_count == 1):
 			die()
 		else:
