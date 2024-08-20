@@ -14,7 +14,7 @@ extends Node
 @onready var aim_line = $aim_line
 @onready var aim_raycast = $aim_raycast
 @onready var screen_size = get_viewport().get_visible_rect().end
-@onready var player_speed = 1200 if game_config.debug_mode else 400
+@onready var player_speed = 400#1200 if game_config.debug_mode else 400
 @onready var enemy_distance = player_speed * (enemy_timer.wait_time)
 @onready var music_loop = $music_loop
 
@@ -35,7 +35,7 @@ func win():
 
 func set_configs():
 	set_config_body(player)
-	player_speed = 2400 if game_config.debug_mode else 400
+	player_speed = 400#2400 if game_config.debug_mode else 400
 
 func set_config_body(body):
 	body.easy_mode = game_config.easy_mode
