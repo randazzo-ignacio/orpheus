@@ -63,6 +63,10 @@ func stop_moving():
 	moving = false
 	animation.play("idle")
 
+func false_moving():
+	moving = true
+	animation.play("idle")
+
 func start_moving():
 	moving = true
 	animation.play("walk")

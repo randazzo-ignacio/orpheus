@@ -23,7 +23,7 @@ func game_start():
 		music_loops[index].play()
 	music_loops[0].volume_db = 0
 	player.start(player_spawn.position)
-	player.start_moving()
+	player.false_moving()
 	enemy_timer.start()
 
 func game_over():
