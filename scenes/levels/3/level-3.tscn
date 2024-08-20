@@ -185,3 +185,5 @@ max_polyphony = 64
 
 [node name="Charon" parent="." instance=ExtResource("16_wvoh5")]
 position = Vector2(18950, 775)
+
+[connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]

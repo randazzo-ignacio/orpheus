@@ -61,7 +61,7 @@ func _on_body_entered(_body):
 func _on_jump_timer_timeout() -> void:
 	jump()
 	jump_timer.stop()
-	linear_velocity = Vector2(-player_speed/2, -player_speed)
+	linear_velocity = Vector2(-player_speed/2.0, -player_speed)
 
 func _on_land_timer_timeout() -> void:
 	land()

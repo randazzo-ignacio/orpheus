@@ -33,6 +33,10 @@ func game_start():
 	
 func game_over():
 	enemy_timer.stop()
+	get_parent().load_level(get_parent().level1)
+
+func win():
+	get_parent().load_level(get_parent().level2)
 
 func set_configs():
 	set_config_body(player)

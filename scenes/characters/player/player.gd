@@ -178,7 +178,9 @@ func _process(_delta):
 		elif Input.is_action_just_pressed("hard_note7"): add_to_scale("G")
 
 func die():
-	if (!debug_mode): hide()
+	if (!debug_mode): 
+		hide()
+		get_parent().game_over()
 
 func get_hit():
 	if(shield_ready):

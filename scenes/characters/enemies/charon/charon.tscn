@@ -189,3 +189,5 @@ texture = ExtResource("11_4qrii")
 position = Vector2(40, -130)
 scale = Vector2(0.15, 0.15)
 texture = ExtResource("11_4qrii")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

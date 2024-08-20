@@ -20,6 +20,6 @@ func _process(_delta):
 
 func _on_body_entered(body):
 	print("projectile body enteder")
-	if(body.has_method("try_scale")): 
+	if(body.has_method("try_scale")):
 		body.try_scale(proj_scale)
 	queue_free()
