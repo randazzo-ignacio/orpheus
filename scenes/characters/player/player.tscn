@@ -225,21 +225,18 @@ default_color = Color(0.852662, 0, 0.133336, 0.760784)
 
 [node name="C" type="Line2D" parent="current_combo/Lyre"]
 position = Vector2(50, 0)
-scale = Vector2(1, 1)
 points = PackedVector2Array(-95, -75, -95, 95)
 width = 20.0
 default_color = Color(0.852662, 0, 0.133336, 0.760784)
 
 [node name="D" type="Line2D" parent="current_combo/Lyre"]
 position = Vector2(75, -5)
-scale = Vector2(1, 1)
 points = PackedVector2Array(-95, -70, -95, 85)
 width = 20.0
 default_color = Color(0.852662, 0, 0.133336, 0.760784)
 
 [node name="E" type="Line2D" parent="current_combo/Lyre"]
 position = Vector2(95, 0)
-scale = Vector2(1, 1)
 points = PackedVector2Array(-95, -75, -95, 65)
 width = 20.0
 default_color = Color(0.852662, 0, 0.133336, 0.760784)

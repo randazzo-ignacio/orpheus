@@ -72,7 +72,7 @@ func _ready():
 	update_music()
 
 func play_scale(my_scale):
-	await get_tree().create_timer(0.5).timeout
+	await get_tree().create_timer(0.2).timeout
 	music_scales.get_node(my_scale).play()
 
 func check_scale(note):
