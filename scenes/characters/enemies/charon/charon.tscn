@@ -1,7 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://bw2t6yy5n7tce"]
+[gd_scene load_steps=15 format=3 uid="uid://bw2t6yy5n7tce"]
 
 [ext_resource type="Texture2D" uid="uid://i8jojuwds6kv" path="res://art/2d/characters/charon/charon-1.svg" id="1_qgcd1"]
+[ext_resource type="Script" path="res://scenes/characters/enemies/charon/charon.gd" id="1_y1qo7"]
 [ext_resource type="Texture2D" uid="uid://cbexi4vtroo7o" path="res://art/2d/characters/charon/charon-sleeping-1.svg" id="2_8qb35"]
+[ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="3_cu7ov"]
+[ext_resource type="Texture2D" uid="uid://crihbq463d5se" path="res://art/2d/sprites/notes/G.png" id="4_juj62"]
+[ext_resource type="Texture2D" uid="uid://kiw8e2pcxt3m" path="res://art/2d/sprites/notes/F.png" id="5_qeg3j"]
+[ext_resource type="Texture2D" uid="uid://dpdxjx1vqjuq7" path="res://art/2d/sprites/notes/D.png" id="6_c46j7"]
+[ext_resource type="Texture2D" uid="uid://bc5v8ecs13uty" path="res://art/2d/sprites/notes/A.png" id="7_g5wxd"]
+[ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="8_6h1vn"]
+[ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="9_qa42g"]
+[ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="10_5rb7k"]
+[ext_resource type="Texture2D" uid="uid://c8cc83nh8vg8f" path="res://art/2d/sprites/hearts.svg" id="11_4qrii"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ikoih"]
 animations = [{
@@ -27,6 +37,7 @@ radius = 67.0
 height = 322.0
 
 [node name="Charon" type="RigidBody2D"]
+script = ExtResource("1_y1qo7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_ikoih")
@@ -34,3 +45,146 @@ animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("CapsuleShape2D_8klj3")
+
+[node name="Scales" parent="." instance=ExtResource("3_cu7ov")]
+
+[node name="easy_notes_1" type="Sprite2D" parent="."]
+position = Vector2(0, -200)
+
+[node name="G" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_juj62")
+
+[node name="F" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="D" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="A" type="Sprite2D" parent="easy_notes_1"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
+[node name="hard_notes_1" type="Sprite2D" parent="."]
+position = Vector2(0, -200)
+
+[node name="A" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
+[node name="B" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_6h1vn")
+
+[node name="C" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_qa42g")
+
+[node name="D" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="E" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_5rb7k")
+
+[node name="F" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="G" type="Sprite2D" parent="hard_notes_1"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_juj62")
+
+[node name="easy_notes_2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(0, -200)
+
+[node name="A" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(-51, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
+[node name="D" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(-17, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="F" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(18, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="G" type="Sprite2D" parent="easy_notes_2"]
+position = Vector2(54, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_juj62")
+
+[node name="hard_notes_2" type="Sprite2D" parent="."]
+position = Vector2(0, -200)
+
+[node name="C" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(-86, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_qa42g")
+
+[node name="A" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(-52, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_g5wxd")
+
+[node name="B" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(-23, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_6h1vn")
+
+[node name="D" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(11, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_c46j7")
+
+[node name="E" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(41, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_5rb7k")
+
+[node name="F" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(70, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_qeg3j")
+
+[node name="G" type="Sprite2D" parent="hard_notes_2"]
+position = Vector2(100, -60)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_juj62")
+
+[node name="life" type="Sprite2D" parent="."]
+position = Vector2(0, -65)
+
+[node name="life1" type="Sprite2D" parent="life"]
+position = Vector2(-40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("11_4qrii")
+
+[node name="life2" type="Sprite2D" parent="life"]
+position = Vector2(0, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("11_4qrii")
+
+[node name="life3" type="Sprite2D" parent="life"]
+position = Vector2(40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("11_4qrii")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://didbf7ik11kx0"]
+[gd_scene load_steps=23 format=3 uid="uid://didbf7ik11kx0"]
 
 [ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="1_l2o0w"]
 [ext_resource type="Script" path="res://scenes/levels/1/level-1.gd" id="1_ligi3"]
@@ -18,6 +18,7 @@
 [ext_resource type="AudioStream" uid="uid://ca0xrejnqpte" path="res://art/music/lvl1-2/5-metales.mp3" id="15_i205j"]
 [ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="16_74c44"]
 [ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="17_hnwmu"]
+[ext_resource type="PackedScene" uid="uid://bw2t6yy5n7tce" path="res://scenes/characters/enemies/charon/charon.tscn" id="19_qw5ju"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_88kuj"]
 size = Vector2(10, 1100)
@@ -187,6 +188,9 @@ max_polyphony = 64
 [node name="seven" type="AudioStreamPlayer" parent="music"]
 stream = ExtResource("17_hnwmu")
 max_polyphony = 64
+
+[node name="Charon" parent="." instance=ExtResource("19_qw5ju")]
+position = Vector2(18950, 775)
 
 [connection signal="timeout" from="enemy_timer" to="." method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="bat_timer" to="." method="_on_bat_timer_timeout"]
