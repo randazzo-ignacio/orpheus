@@ -1,0 +1,186 @@
+[gd_scene load_steps=22 format=3 uid="uid://c84c25ufk7i7a"]
+
+[ext_resource type="Script" path="res://scenes/levels/2/level_2.gd" id="1_8f8mg"]
+[ext_resource type="Texture2D" uid="uid://dla42huiaox4n" path="res://art/2d/backgrounds/lvl2/1-background.png" id="1_irlo1"]
+[ext_resource type="PackedScene" uid="uid://c0c8rrb3d466y" path="res://scenes/configs/game_config/game_config.tscn" id="2_3smb4"]
+[ext_resource type="Texture2D" uid="uid://cu7nddr5ynait" path="res://art/2d/backgrounds/lvl2/2-midback.png" id="2_3ydp1"]
+[ext_resource type="PackedScene" uid="uid://do0irpsp32ynl" path="res://scenes/characters/enemies/spider/spider.tscn" id="3_thtq2"]
+[ext_resource type="Texture2D" uid="uid://y41dvwomc588" path="res://art/2d/backgrounds/lvl2/3-backwater.png" id="6_j5ovf"]
+[ext_resource type="Texture2D" uid="uid://dlyqewfdl43wg" path="res://art/2d/backgrounds/lvl2/4-watertop.png" id="7_fmjh6"]
+[ext_resource type="PackedScene" uid="uid://uooh6q48m2ft" path="res://scenes/characters/player/player.tscn" id="7_rukm1"]
+[ext_resource type="Texture2D" uid="uid://256bymvrgtb7" path="res://art/2d/backgrounds/lvl2/5-front.png" id="8_dkpn1"]
+[ext_resource type="AudioStream" uid="uid://rifti4nkyhgc" path="res://art/music/lvl1-2/1-arpa.mp3" id="8_j2vjx"]
+[ext_resource type="AudioStream" uid="uid://br8e36d17gwlt" path="res://art/music/lvl1-2/2-pizzicado.mp3" id="9_3xwhc"]
+[ext_resource type="AudioStream" uid="uid://dpy5vf50jeinu" path="res://art/music/lvl1-2/3-coro.mp3" id="10_qnvwd"]
+[ext_resource type="Texture2D" uid="uid://c2kd0otltdqkc" path="res://art/2d/backgrounds/lvl2/6-boat.png" id="10_w8qr8"]
+[ext_resource type="AudioStream" uid="uid://bpau554gbw4jx" path="res://art/music/lvl1-2/4-frotadas.mp3" id="11_4a53o"]
+[ext_resource type="AudioStream" uid="uid://ca0xrejnqpte" path="res://art/music/lvl1-2/5-metales.mp3" id="12_bxg2l"]
+[ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="13_nt4eo"]
+[ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="14_rc7vl"]
+[ext_resource type="PackedScene" uid="uid://bw2t6yy5n7tce" path="res://scenes/characters/enemies/charon/charon.tscn" id="15_0g8tb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jd4gh"]
+size = Vector2(10, 1100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u1lja"]
+size = Vector2(10, 1100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v3sh1"]
+size = Vector2(2000, 10)
+
+[node name="Level-2" type="Node"]
+script = ExtResource("1_8f8mg")
+game_config_scene = ExtResource("2_3smb4")
+spider_scene = ExtResource("3_thtq2")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer1" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(6100, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_irlo1")
+centered = false
+offset = Vector2(-50, -50)
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(8190, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_3ydp1")
+centered = false
+offset = Vector2(-50, -50)
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(5120, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_j5ovf")
+centered = false
+offset = Vector2(-50, 600)
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(4090, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
+scale = Vector2(0.4, 0.2)
+texture = ExtResource("7_fmjh6")
+centered = false
+offset = Vector2(-50, 3500)
+
+[node name="ParallaxFront" type="ParallaxBackground" parent="."]
+layer = 0
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxFront"]
+motion_mirroring = Vector2(6140, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxFront/ParallaxLayer5"]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("8_dkpn1")
+centered = false
+offset = Vector2(-50, -50)
+
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxFront"]
+
+[node name="Player" parent="." instance=ExtResource("7_rukm1")]
+position = Vector2(180, 850)
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+z_index = 1
+position = Vector2(-150, -50)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("10_w8qr8")
+centered = false
+offset = Vector2(-50, -50)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+offset = Vector2(780, -310)
+
+[node name="wall_right" type="CharacterBody2D" parent="Player"]
+position = Vector2(1740, -310)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_right"]
+shape = SubResource("RectangleShape2D_jd4gh")
+
+[node name="wall_left" type="CharacterBody2D" parent="Player"]
+position = Vector2(-180, -310)
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_left"]
+shape = SubResource("RectangleShape2D_u1lja")
+
+[node name="wall_top" type="CharacterBody2D" parent="Player"]
+position = Vector2(780, -850)
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_top"]
+shape = SubResource("RectangleShape2D_v3sh1")
+
+[node name="wall_bot" type="CharacterBody2D" parent="Player"]
+position = Vector2(780, 230)
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/wall_bot"]
+shape = SubResource("RectangleShape2D_v3sh1")
+
+[node name="enemy_timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[node name="enemy_walker_spawn" type="Marker2D" parent="."]
+position = Vector2(1000, 900)
+
+[node name="player_spawn" type="Marker2D" parent="."]
+position = Vector2(180, 850)
+
+[node name="player_end" type="Marker2D" parent="."]
+position = Vector2(18000, 850)
+
+[node name="aim_raycast" type="RayCast2D" parent="."]
+position = Vector2(128, 112)
+
+[node name="aim_line" type="Line2D" parent="."]
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+max_polyphony = 64
+
+[node name="one" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("8_j2vjx")
+max_polyphony = 64
+
+[node name="two" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("9_3xwhc")
+max_polyphony = 64
+
+[node name="three" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("10_qnvwd")
+max_polyphony = 64
+
+[node name="four" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("11_4a53o")
+max_polyphony = 64
+
+[node name="five" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("12_bxg2l")
+max_polyphony = 64
+
+[node name="six" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("13_nt4eo")
+max_polyphony = 64
+
+[node name="seven" type="AudioStreamPlayer" parent="music"]
+stream = ExtResource("14_rc7vl")
+max_polyphony = 64
+
+[node name="Charon" parent="." instance=ExtResource("15_0g8tb")]
+position = Vector2(18950, 775)
