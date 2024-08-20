@@ -5,7 +5,7 @@ extends Area2D
 @export var life_count = 3
 @export var spawn_location = Vector2.ZERO
 @export var orpheus_projectile :PackedScene
-@export var max_combo = 0
+@export var max_combo = 1
 @onready var debug = $DEBUG
 @onready var animation = $AnimatedSprite2D
 @onready var collision = $CollisionShape2D
@@ -81,7 +81,7 @@ func check_scale(note):
 		if (scales.left(current_scale.length()+1) == (current_scale+note)):
 			current_scale += note
 			if(current_scale.length() == scales.length()):
-				max_combo += 1
+				if(max_combo <= 7): max_combo += 1
 				if(mode_scales.find(scales)==0):
 					play_scale(current_scale, 0.1)
 					shield_ready = true
@@ -131,7 +131,7 @@ func good_note(note):
 
 func wrong_note():
 	miss_sound.play()
-	if (max_combo > 0): max_combo -= 1
+	if (max_combo > 1): max_combo -= 1
 	current_scale = ""
 	update_current_combo()
 	lyre.play("miss")
@@ -170,7 +170,7 @@ func get_hit():
 	if(shield_ready):
 		shield_ready = false
 	else:
-		if(max_combo > 0): max_combo -= 1
+		if(max_combo > 1): max_combo -= 1
 		if(life_count == 1):
 			die()
 		else:
