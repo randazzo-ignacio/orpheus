@@ -78,6 +78,7 @@ func shoot_projectile(angle):
 		add_child(proj)
 		proj.rotation = angle
 		proj.position = player.position
+		player.play_scale(player.current_scale, 0.0)
 		player.shot_fired()
 
 func _process(_delta):

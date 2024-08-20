@@ -71,8 +71,8 @@ func _ready():
 	update_current_combo()
 	update_music()
 
-func play_scale(my_scale):
-	await get_tree().create_timer(0.2).timeout
+func play_scale(my_scale, delay):
+	await get_tree().create_timer(delay).timeout
 	music_scales.get_node(my_scale).play()
 
 func check_scale(note):
@@ -82,8 +82,8 @@ func check_scale(note):
 			current_scale += note
 			if(current_scale.length() == scales.length()):
 				max_combo += 1
-				play_scale(current_scale)
 				if(mode_scales.find(scales)==0):
+					play_scale(current_scale, 0.1)
 					shield_ready = true
 					current_scale = ""
 				else:
