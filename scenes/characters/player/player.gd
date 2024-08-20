@@ -52,7 +52,7 @@ var shield_ready = false
 
 func update_music():
 	for index in music_loops.size():
-		music_loops[index].volume_db = (20) if (max_combo>=index) else (-100)
+		music_loops[index].volume_db = (10) if (max_combo>=index) else (-100)
 
 func start(pos):
 	position = pos
