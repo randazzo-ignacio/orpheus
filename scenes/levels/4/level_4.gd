@@ -16,20 +16,22 @@ extends Node
 @onready var screen_size = get_viewport().get_visible_rect().end
 @onready var player_speed = 1200 if game_config.debug_mode else 400
 @onready var enemy_distance = player_speed * (enemy_timer.wait_time)
-@onready var music_loops = [$music/one, $music/two, $music/three, $music/four, $music/five, $music/six, $music/seven]
+@onready var music_loop = $music_loop
 
 func game_start():
 	enemy_walker_spawn.position.x += enemy_distance
-	for index in music_loops.size(): 
-		music_loops[index].volume_db = -100
-		music_loops[index].play()
-	music_loops[0].volume_db = 0
+	music_loop.play()
 	player.start(player_spawn.position)
 	player.start_moving()
 	enemy_timer.start()
 	
 func game_over():
 	enemy_timer.stop()
+	get_parent().load_level(get_parent().level4)
+
+func win():
+	queue_free()
+	get_parent().load_level_cinematic(get_parent().menu, get_parent().ending)
 
 func set_configs():
 	set_config_body(player)
@@ -80,7 +82,7 @@ func shoot_projectile(angle):
 		var proj = player.orpheus_projectile.instantiate()
 		proj.proj_scale = player.current_scale
 		var mouse_target = get_viewport().get_mouse_position() + (player.position - player_spawn.position)
-		proj.destination = get_screen_edge(mouse_target, player.position, 10)
+		proj.destination = get_screen_edge(mouse_target, player.position, 10) + Vector2(10*player_speed,0)
 		add_child(proj)
 		proj.rotation = angle
 		proj.position = player.position

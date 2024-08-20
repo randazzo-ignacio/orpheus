@@ -29,10 +29,11 @@ func game_start():
 
 func game_over():
 	enemy_timer.stop()
+	get_parent().load_level(get_parent().level2, false)
 
 func set_configs():
 	set_config_body(player)
-	player_speed = 2400 if game_config.debug_mode else 400
+	player_speed = 2800 if game_config.debug_mode else 400
 
 func set_config_body(body):
 	body.easy_mode = game_config.easy_mode
@@ -40,7 +41,7 @@ func set_config_body(body):
 	body.update_configs()
 
 func win():
-	get_parent().load_level(get_parent().level3)
+	get_parent().load_level(get_parent().level3, false)
 
 func check_boss_location():
 	if (player.position.x >= player_end.position.x):

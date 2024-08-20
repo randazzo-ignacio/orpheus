@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://bxmqrbpt23qaq"]
+[gd_scene load_steps=17 format=3 uid="uid://bxmqrbpt23qaq"]
 
 [ext_resource type="Script" path="res://scenes/characters/enemies/cerberus/cerberus.gd" id="1_fi6qd"]
 [ext_resource type="Texture2D" uid="uid://b8sbkuko6m7au" path="res://art/2d/characters/cerberus/cerberus-sleeping.svg" id="1_o0oky"]
@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="10_nmwhj"]
 [ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="11_tpeuj"]
 [ext_resource type="PackedScene" uid="uid://dxvj7d0u0fwvw" path="res://scenes/configs/scales/scales.tscn" id="12_0vvct"]
+[ext_resource type="Texture2D" uid="uid://c8cc83nh8vg8f" path="res://art/2d/sprites/hearts.svg" id="14_hm44x"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_snwux"]
 animations = [{
@@ -128,5 +129,22 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("11_tpeuj")
 
 [node name="Scales" parent="." instance=ExtResource("12_0vvct")]
+
+[node name="life" type="Sprite2D" parent="."]
+
+[node name="life1" type="Sprite2D" parent="life"]
+position = Vector2(-40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_hm44x")
+
+[node name="life2" type="Sprite2D" parent="life"]
+position = Vector2(0, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_hm44x")
+
+[node name="life3" type="Sprite2D" parent="life"]
+position = Vector2(40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_hm44x")
 
 [connection signal="timeout" from="bite_timer" to="." method="_on_bite_timer_timeout"]

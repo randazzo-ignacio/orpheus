@@ -10,13 +10,13 @@
 [ext_resource type="Texture2D" uid="uid://cdqlhkl41t0db" path="res://art/2d/backgrounds/lvl3/4-floor.png" id="7_hqab0"]
 [ext_resource type="Texture2D" uid="uid://b17343cj7ir3" path="res://art/2d/backgrounds/lvl3/5-front.png" id="8_l7rl7"]
 [ext_resource type="Texture2D" uid="uid://cdltmj0hftefu" path="res://art/2d/backgrounds/lvl3/6-boat.png" id="9_geqst"]
-[ext_resource type="AudioStream" uid="uid://rifti4nkyhgc" path="res://art/music/lvl1-2/1-arpa.mp3" id="9_gkmcp"]
-[ext_resource type="AudioStream" uid="uid://br8e36d17gwlt" path="res://art/music/lvl1-2/2-pizzicado.mp3" id="10_66ty3"]
-[ext_resource type="AudioStream" uid="uid://dpy5vf50jeinu" path="res://art/music/lvl1-2/3-coro.mp3" id="11_cafhn"]
-[ext_resource type="AudioStream" uid="uid://bpau554gbw4jx" path="res://art/music/lvl1-2/4-frotadas.mp3" id="12_wx61v"]
-[ext_resource type="AudioStream" uid="uid://ca0xrejnqpte" path="res://art/music/lvl1-2/5-metales.mp3" id="13_ca3kw"]
-[ext_resource type="AudioStream" uid="uid://bejc0h42e2mjw" path="res://art/music/lvl1-2/6-percu.mp3" id="14_uj6u0"]
-[ext_resource type="AudioStream" uid="uid://wurnkxtitdwj" path="res://art/music/lvl1-2/7-guitarra.mp3" id="15_8gjt1"]
+[ext_resource type="AudioStream" uid="uid://b5c1p7akwidis" path="res://art/music/lvl3/1-arpa.mp3" id="11_kw4b0"]
+[ext_resource type="AudioStream" uid="uid://cirgf1gerbhjb" path="res://art/music/lvl3/2-pizzicado.mp3" id="12_rvu7d"]
+[ext_resource type="AudioStream" uid="uid://b22tphpqidh1v" path="res://art/music/lvl3/3-cuerdas.mp3" id="13_v7ms0"]
+[ext_resource type="AudioStream" uid="uid://ou2imp63cbvi" path="res://art/music/lvl3/3-frotadas.mp3" id="14_novcx"]
+[ext_resource type="AudioStream" uid="uid://ufgid5w1qcqk" path="res://art/music/lvl3/4-metales.mp3" id="15_1dwso"]
+[ext_resource type="AudioStream" uid="uid://cclpeynpp4inc" path="res://art/music/lvl3/6-percu.mp3" id="16_pp0vs"]
+[ext_resource type="AudioStream" uid="uid://6k53n43lcrlm" path="res://art/music/lvl3/7-bajo.mp3" id="17_0m58x"]
 [ext_resource type="PackedScene" uid="uid://bxmqrbpt23qaq" path="res://scenes/characters/enemies/cerberus/cerberus.tscn" id="19_dqsc6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lkbfy"]
@@ -162,31 +162,31 @@ collision_mask = 3
 max_polyphony = 64
 
 [node name="one" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("9_gkmcp")
+stream = ExtResource("11_kw4b0")
 max_polyphony = 64
 
 [node name="two" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("10_66ty3")
+stream = ExtResource("12_rvu7d")
 max_polyphony = 64
 
 [node name="three" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("11_cafhn")
+stream = ExtResource("13_v7ms0")
 max_polyphony = 64
 
 [node name="four" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("12_wx61v")
+stream = ExtResource("14_novcx")
 max_polyphony = 64
 
 [node name="five" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("13_ca3kw")
+stream = ExtResource("15_1dwso")
 max_polyphony = 64
 
 [node name="six" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("14_uj6u0")
+stream = ExtResource("16_pp0vs")
 max_polyphony = 64
 
 [node name="seven" type="AudioStreamPlayer" parent="music"]
-stream = ExtResource("15_8gjt1")
+stream = ExtResource("17_0m58x")
 max_polyphony = 64
 
 [node name="Cerberus" parent="." instance=ExtResource("19_dqsc6")]

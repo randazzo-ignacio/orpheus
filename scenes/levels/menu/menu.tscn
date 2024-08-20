@@ -16,6 +16,7 @@ level1 = ExtResource("2_73jg5")
 level2 = ExtResource("3_efa85")
 level3 = ExtResource("4_5idyp")
 level4 = ExtResource("5_6mu5o")
+menu = null
 
 [node name="intro" type="VideoStreamPlayer" parent="."]
 offset_right = 1920.0
@@ -49,11 +50,11 @@ offset_right = 1600.0
 offset_bottom = 992.0
 
 [node name="debug_button" type="Button" parent="."]
-offset_left = 728.0
-offset_top = 608.0
-offset_right = 1232.0
-offset_bottom = 712.0
-theme_override_font_sizes/font_size = 50
+offset_left = 24.0
+offset_top = 1040.0
+offset_right = 71.0
+offset_bottom = 1064.0
+theme_override_font_sizes/font_size = 10
 text = "DEBUG"
 
 [connection signal="pressed" from="easy_button" to="." method="_on_easy_button_pressed"]

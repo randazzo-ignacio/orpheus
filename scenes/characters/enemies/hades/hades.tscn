@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://cigwxiyvgtxpj"]
+[gd_scene load_steps=17 format=3 uid="uid://cigwxiyvgtxpj"]
 
 [ext_resource type="Script" path="res://scenes/characters/enemies/hades/hades.gd" id="1_yig37"]
 [ext_resource type="Texture2D" uid="uid://ufol5wyftmg1" path="res://art/2d/characters/hades/hades-sleeping.svg" id="2_2qhyp"]
@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bksljrnrvkqfa" path="res://art/2d/sprites/notes/C.png" id="10_lv4gy"]
 [ext_resource type="Texture2D" uid="uid://g1kbawembf8r" path="res://art/2d/sprites/notes/B.png" id="11_48o70"]
 [ext_resource type="Texture2D" uid="uid://cd2lcu2y0q3jv" path="res://art/2d/sprites/notes/E.png" id="12_uv6q8"]
+[ext_resource type="Texture2D" uid="uid://c8cc83nh8vg8f" path="res://art/2d/sprites/hearts.svg" id="14_ef407"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_delra"]
 animations = [{
@@ -83,6 +84,7 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("9_q7wqv")
 
 [node name="hard_notes1" type="Sprite2D" parent="."]
+visible = false
 position = Vector2(0, -250)
 
 [node name="C" type="Sprite2D" parent="hard_notes1"]
@@ -145,6 +147,7 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("6_fmch2")
 
 [node name="hard_notes2" type="Sprite2D" parent="."]
+visible = false
 position = Vector2(0, -250)
 
 [node name="A" type="Sprite2D" parent="hard_notes2"]
@@ -207,6 +210,7 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("8_5x868")
 
 [node name="hard_notes3" type="Sprite2D" parent="."]
+visible = false
 position = Vector2(0, -250)
 
 [node name="G" type="Sprite2D" parent="hard_notes3"]
@@ -269,6 +273,7 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("9_q7wqv")
 
 [node name="hard_notes4" type="Sprite2D" parent="."]
+visible = false
 position = Vector2(0, -250)
 
 [node name="A" type="Sprite2D" parent="hard_notes4"]
@@ -308,5 +313,23 @@ texture = ExtResource("12_uv6q8")
 
 [node name="fire_timer" type="Timer" parent="."]
 wait_time = 2.0
+
+[node name="life" type="Sprite2D" parent="."]
+position = Vector2(0, -65)
+
+[node name="life1" type="Sprite2D" parent="life"]
+position = Vector2(-40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_ef407")
+
+[node name="life2" type="Sprite2D" parent="life"]
+position = Vector2(0, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_ef407")
+
+[node name="life3" type="Sprite2D" parent="life"]
+position = Vector2(40, -130)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_ef407")
 
 [connection signal="timeout" from="fire_timer" to="." method="_on_fire_timer_timeout"]

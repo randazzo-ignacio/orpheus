@@ -34,10 +34,12 @@ func game_start():
 	
 func game_over():
 	enemy_timer.stop()
-	get_parent().load_level(get_parent().level1)
+	get_parent().load_level(get_parent().level1, false)
 
 func win():
-	get_parent().load_level(get_parent().level2)
+	queue_free()
+	get_parent().load_level_cinematic(get_parent().menu, get_parent().ending)
+	#get_parent().load_level(get_parent().level2, false)
 
 func set_configs():
 	set_config_body(player)

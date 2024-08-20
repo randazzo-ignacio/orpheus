@@ -55,10 +55,6 @@ func start(pos):
 	show()
 	collision.disabled = false
 
-func update_music():
-	for index in music_loops.size():
-		music_loops[index].volume_db = (0) if (max_combo>=index) else (-100)
-
 func stop_moving():
 	moving = false
 	animation.play("idle")
@@ -79,7 +75,6 @@ func update_configs():
 func _ready():
 	update_configs()
 	update_current_combo()
-	update_music()
 
 func play_scale(my_scale, delay):
 	await get_tree().create_timer(delay).timeout
@@ -161,7 +156,6 @@ func update_shield():
 func _process(_delta):
 	update_hearts()
 	update_shield()
-	update_music()
 	debug.text = "max_combo: "+str(max_combo)
 	if easy_mode:
 		if   Input.is_action_just_pressed("easy_note1"): add_to_scale("A")
