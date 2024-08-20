@@ -132,3 +132,27 @@ max_polyphony = 64
 
 [node name="Hades" parent="." instance=ExtResource("17_lfkwv")]
 position = Vector2(1500, 750)
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+max_polyphony = 64
+
+[node name="one" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64
+
+[node name="two" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64
+
+[node name="three" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64
+
+[node name="four" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64
+
+[node name="five" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64
+
+[node name="six" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64
+
+[node name="seven" type="AudioStreamPlayer" parent="music"]
+max_polyphony = 64

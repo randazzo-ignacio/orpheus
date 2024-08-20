@@ -16,7 +16,6 @@ level1 = ExtResource("2_73jg5")
 level2 = ExtResource("3_efa85")
 level3 = ExtResource("4_5idyp")
 level4 = ExtResource("5_6mu5o")
-menu = null
 
 [node name="intro" type="VideoStreamPlayer" parent="."]
 offset_right = 1920.0

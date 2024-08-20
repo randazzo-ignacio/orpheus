@@ -29,7 +29,7 @@ func game_start():
 	
 func game_over():
 	enemy_timer.stop()
-	get_parent().load_level(get_parent().level3)
+	get_parent().load_level(get_parent().level3, false)
 	
 func win():
 	queue_free()
