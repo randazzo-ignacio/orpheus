@@ -59,6 +59,7 @@ rotation = 1.5708
 shape = SubResource("CapsuleShape2D_vioq7")
 
 [node name="fire_timer" type="Timer" parent="."]
+wait_time = 2.0
 
 [node name="easy_notes" type="Sprite2D" parent="."]
 position = Vector2(0, -100)
