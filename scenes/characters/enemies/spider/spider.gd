@@ -40,9 +40,9 @@ func sleep():
 
 func try_scale(text):
 	if easy_mode:
-		if (text == easy_scale): die()
+		if (text == easy_scale): sleep()
 	else: # Hard mode
-		if (text == hard_scale): die()
+		if (text == hard_scale): sleep()
 
 func _on_body_entered(_body):
 	sleep()
